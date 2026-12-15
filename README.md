@@ -1,0 +1,23 @@
+# Ainiverse
+
+The AI-rendered universes behind Mộng Nam's short films. A universe here is a world with a core law, beings, institutions and a hidden thread: every short stands alone, and together they tell one story.
+
+Sibling of [Namiverse](https://southocean.github.io/namiverse/), the atlas of the real world at its edges.
+
+Live site: https://southocean.github.io/ainiverse/
+
+## What's inside
+
+- `data/universes.json`: the list of universes shown on the home page.
+- `content/universes/<id>.md`: one bible per universe: core law, world, beings, institutions, thread, episodes. `u01.md` holds the first universe and its premise candidates.
+- `content/toolkit.md`: how a universe is built, the episode card, and seven ways to connect shorts.
+- `content/lab/joyrender.md` and `data/lab/joyrender.json`: a study of how JOYRENDER writes, built from all 48 of their Shorts (titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and are not stored).
+
+## Adding a universe
+
+1. Copy `content/universes/u01.md` to `content/universes/u02.md` and fill it.
+2. Add an entry to `data/universes.json`.
+
+## Running it
+
+A static site with no build step. Serve the folder with any static server, for example `python3 -m http.server`, and open http://localhost:8000. Markdown is rendered in the browser with a vendored copy of [marked](https://marked.js.org/) (`vendor/`).

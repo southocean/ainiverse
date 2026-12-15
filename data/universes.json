@@ -1,0 +1,11 @@
+{
+  "universes": [
+    {
+      "id": "u01",
+      "name": "Universe 01",
+      "status": "Choosing the premise",
+      "tagline": "The first Ainiverse universe. Six premise candidates on the table.",
+      "content": "content/universes/u01.md"
+    }
+  ]
+}
