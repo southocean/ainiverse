@@ -59,3 +59,5 @@ main{padding:28px 20px 60px}
 .strip a{flex:0 1 0;min-width:1px;background:var(--acc);border-radius:2px}
 .strip a:hover,.strip a:focus-visible{background:var(--gold)}
 .rhythm .note{font-size:13px;color:var(--mute)}
+.md [id]{scroll-margin-top:84px}
+@media(max-width:600px){.hd{position:static}.hd-in{position:relative;gap:8px}.theme{position:absolute;top:14px;right:16px}.md [id]{scroll-margin-top:12px}.md td:last-child{min-width:170px}}

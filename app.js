@@ -15,10 +15,18 @@ async function home() {
   main.innerHTML = `<section class="hero"><h1>Ainiverse</h1>
     <p>The AI-rendered universes behind Mộng Nam's short films. Each universe has a core law, a world, its beings and a hidden thread. Every short stands on its own; together they tell one story.</p>
     <p>Its sibling, <a href="https://southocean.github.io/namiverse/">Namiverse</a>, collects the real world at its edges. Ainiverse goes one step further.</p></section>
-    <div class="grid">${cards}<a class="card ghost" href="#/toolkit"><span class="tag">Template</span><h3>The next universe</h3><p>How a universe is built: the bible, the episode card, and seven ways to connect shorts.</p></a></div>`;
+    <div class="grid">${cards}<a class="card" href="#/characters"><span class="tag">Casting</span><h3>Characters</h3><p>Who should lead: 7 shortlisted figures, 30 checked, and how the rival channels are doing.</p></a><a class="card ghost" href="#/toolkit"><span class="tag">Template</span><h3>The next universe</h3><p>How a universe is built: the bible, the episode card, and seven ways to connect shorts.</p></a></div>`;
 }
 
 async function page(path) { main.innerHTML = md(await get(path)); }
+
+/* In-page links: the hash belongs to the router, so scroll instead of navigating. */
+function jumps() {
+  main.querySelectorAll('a[href^="#"]:not([href^="#/"])').forEach(a => a.onclick = e => {
+    e.preventDefault();
+    document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({ behavior: 'smooth' });
+  });
+}
 
 async function universe(id) {
   const { universes } = await get('data/universes.json', 'json');
@@ -88,6 +96,7 @@ async function route() {
     if (!h) { mark('#/'); await home(); }
     else if (h.startsWith('u/')) { mark('#/'); await universe(h.slice(2)); }
     else if (h === 'toolkit') { mark('#/toolkit'); await page('content/toolkit.md'); }
+    else if (h === 'characters') { mark('#/characters'); await page('content/characters.md'); jumps(); }
     else if (h === 'technicality' || h.startsWith('technicality/')) { mark('#/technicality'); await technicality(h.slice(13) || 'start'); }
     else if (h === 'lab') { mark('#/lab'); labIndex(); }
     else if (h === 'lab/joyrender') { mark('#/lab'); await lab(); }
