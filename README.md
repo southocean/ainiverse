@@ -10,8 +10,8 @@ Live site: https://southocean.github.io/ainiverse/
 
 - `data/universes.json`: the list of universes shown on the home page.
 - `content/universes/<id>.md`: one bible per universe: core law, world, beings, institutions, thread, episodes. `u01.md` holds the first universe and its premise candidates.
-- `content/toolkit.md`: how a universe is built, the episode card, and seven ways to connect shorts.
-- `content/lab/joyrender.md` and `data/lab/joyrender.json`: a study of how JOYRENDER writes, built from all 48 of their Shorts (titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and are not stored).
+- `content/toolkit.md`: the recipe for a good video, distilled from the channels in the lab, with examples.
+- `content/lab/*.md` and `data/lab/*.json`: video-by-video studies of JOYRENDER (48 Shorts) and Queen Elizabeth I (41 videos). Titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and only short lines are quoted.
 
 ## Adding a universe
 

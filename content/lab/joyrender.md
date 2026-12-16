@@ -18,6 +18,34 @@
 - **They found their voice about two weeks in.** Their first 11 Shorts (6–17 Oct) had a median of 210K, with fan fiction (Zelda, 50K), a raunchy Western (103K) and a monster romance (77K). Then *The Museum of Time* (19 Oct, 873K) and *Kindness Travels* (22 Oct, 844K) paired a cosmic outsider with a sincere ending, and *Remind The Others* (30 Oct, 2.46M) became the breakout.
 - **The cosmic-outsider cluster is the engine.** Heavenly bureaucracy, alien visitors, the Museum of Time, gossiping goddesses and cosmic oracles hold 7 of the top 10.
 
+## Dissections of the top three
+
+### [Remind The Others](https://www.youtube.com/shorts/OzG_quGVXvI) · 87 s · 2.46M
+
+**Premise:** a soul in heaven asks to be born on Earth, and the clerk walks her through the itinerary.
+
+- **Hook:** the first line is the request itself. No setup.
+- **The engine:** a human life told as a holiday brochure: *"You'll arrive very small and screaming."* Then trying to fit in, a side quest around 40, love and heartbreak "usually in that order", wrinkles ("I do love vintage"). Each stage is a line everyone has lived, re-labelled as an attraction.
+- **The true moment:** the hard part, people you love leave first, answered by the soul's own optimism: she gets to love them first, and the reunion will be epic.
+- **The reveal:** she will forget who she is when she arrives. Her mission is to remember, and to remind the others.
+- **Why it spread:** the last line is the title, and an instruction to the viewer. Sharing the video *is* reminding the others.
+
+### [An Alien Asks Why Humans Are Like This](https://www.youtube.com/shorts/BHbtO-UJkZg) · 91 s · 2.0M
+
+**Premise:** an alien student on a field trip interviews a human.
+
+- **The engine:** the outsider describes ordinary human life literally, and it sounds insane: *"Same species, different flags."* Olympics and wars, plenty of food that does not reach everyone, a star overhead while we burn ancient goo.
+- **The turn:** the alien is not judging. Where she is from, tomorrow has already happened. No spoilers, but the universe is a big fan.
+- **Why it spread:** it lets the viewer laugh at humanity and feel hopeful about it in the same minute. It is also episode one of a series (*Field Trip*).
+
+### [Why Won't Aliens Talk To Us?](https://www.youtube.com/shorts/DfBivrZ8Z90) · 68 s · 1.23M
+
+**Premise:** on an interstellar cruise past Earth, an alien girl asks her father why they never say hello.
+
+- **The engine:** a mirror. The father explains that humans are too different, with all the prejudices humans use about each other.
+- **The true moment:** the child turns his own argument around: *"You won't even talk to them because they're different."*
+- **The button:** he asks when she got so smart, and she hands back his own phrase: it's common knowledge.
+
 ## Titles and descriptions
 
 ### The title is the premise

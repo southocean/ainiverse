@@ -27,6 +27,25 @@ async function universe(id) {
   await page(u.content);
 }
 
+function labIndex() {
+  main.innerHTML = `<section class="hero"><h1>Writing lab</h1><p>Channels we study, video by video: what they do, why it works, and what we take from it. The distilled recipe lives in the <a href="#/toolkit">Toolkit</a>.</p></section>
+    <div class="grid"><a class="card" href="#/lab/tudor"><span class="tag">41 videos · 17.8M views</span><h3>Queen Elizabeth I</h3><p>Elizabeth I vlogs her own life. One character, influencer formats, Shorts that become long videos.</p></a>
+    <a class="card" href="#/lab/joyrender"><span class="tag">48 Shorts · 22.8M views</span><h3>JOYRENDER</h3><p>1950s Technicolor comedy Shorts. Mythic figures in modern institutions, one sincere line each.</p></a></div>`;
+}
+
+function catalogue(title, list, cols) {
+  const rows = [...list].sort((a, b) => b.views - a.views).map((s, i) =>
+    `<tr><td class="n">${i + 1}</td><td><a href="https://www.youtube.com/watch?v=${esc(s.id)}">${esc(s.title)}</a></td>${cols.map(c => `<td>${c(s)}</td>`).join('')}<td class="n">${s.seconds >= 60 ? Math.floor(s.seconds / 60) + ':' + String(s.seconds % 60).padStart(2, '0') : s.seconds + 's'}</td><td class="n">${fmt(s.views)}</td><td class="n">${esc(s.date.replace('Premiered ', ''))}</td></tr>`).join('');
+  return `<h3>${esc(title)}</h3><div class="tbl cat"><table><thead><tr><th>#</th><th>Title</th>${cols.map(c => `<th>${c.label}</th>`).join('')}<th>Length</th><th>Views</th><th>Posted</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+async function tudor() {
+  const [text, data] = await Promise.all([get('content/lab/tudor.md'), get('data/lab/tudor.json', 'json')]);
+  const kind = s => esc(s.kind); kind.label = 'Type';
+  const table = `<h2 id="catalogue">Catalogue</h2><p>${esc(data.note)}</p>` + catalogue('Long videos', data.long, [kind]) + catalogue('Shorts', data.shorts, [kind]);
+  main.innerHTML = md(text).replace('</article>', table + '</article>');
+}
+
 async function lab() {
   const [text, data] = await Promise.all([get('content/lab/joyrender.md'), get('data/lab/joyrender.json', 'json')]);
   const rows = [...data.shorts].sort((a, b) => b.views - a.views).map((s, i) =>
@@ -46,7 +65,9 @@ async function route() {
     if (!h) { mark('#/'); await home(); }
     else if (h.startsWith('u/')) { mark('#/'); await universe(h.slice(2)); }
     else if (h === 'toolkit') { mark('#/toolkit'); await page('content/toolkit.md'); }
-    else if (h === 'lab/joyrender') { mark('#/lab/joyrender'); await lab(); }
+    else if (h === 'lab') { mark('#/lab'); labIndex(); }
+    else if (h === 'lab/joyrender') { mark('#/lab'); await lab(); }
+    else if (h === 'lab/tudor') { mark('#/lab'); await tudor(); }
     else notFound();
   } catch (e) { notFound(); }
   window.scrollTo(0, 0);
