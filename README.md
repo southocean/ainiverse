@@ -11,6 +11,7 @@ Live site: https://southocean.github.io/ainiverse/
 - `data/universes.json`: the list of universes shown on the home page.
 - `content/universes/<id>.md`: one bible per universe: core law, world, beings, institutions, thread, episodes. `u01.md` holds the first universe and its premise candidates.
 - `content/toolkit.md`: the recipe for a good video, distilled from the channels in the lab, with examples.
+- `content/technicality/*.md`: how the videos are made, step by step: start here, short form, long form. `data/rhythm.json` holds the measured shot lengths drawn on those pages.
 - `content/lab/*.md` and `data/lab/*.json`: video-by-video studies of JOYRENDER (48 Shorts) and Queen Elizabeth I (41 videos). Titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and only short lines are quoted.
 
 ## Adding a universe

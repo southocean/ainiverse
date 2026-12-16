@@ -47,3 +47,15 @@ main{padding:28px 20px 60px}
 .ft{color:var(--mute);font-size:14px;padding-bottom:40px}
 .loading{color:var(--mute)}
 @media(max-width:600px){.nav a{padding:6px 8px;font-size:14px}}
+.sub{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 16px}
+.sub a{padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:var(--page);color:var(--ink2);text-decoration:none;font-weight:500;font-size:15px}
+.sub a:hover{border-color:var(--acc)}
+.sub a[aria-current=page]{background:var(--acc);border-color:var(--acc);color:var(--page);font-weight:600}
+.rhythm{margin:20px 0}
+.rhythm figure{margin:0 0 20px}
+.rhythm figcaption{font-size:14px;margin-bottom:8px;color:var(--ink)}
+.rhythm figcaption span{color:var(--mute)}
+.strip{display:flex;gap:2px;height:40px}
+.strip a{flex:0 1 0;min-width:1px;background:var(--acc);border-radius:2px}
+.strip a:hover,.strip a:focus-visible{background:var(--gold)}
+.rhythm .note{font-size:13px;color:var(--mute)}

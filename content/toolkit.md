@@ -9,6 +9,18 @@
 
 Full breakdowns: [JoyRender](#/lab/joyrender) · [Queen Elizabeth I](#/lab/tudor).
 
+## Watch: GLUMLOT explains his process
+
+[**I Met the Director Building Dream Worlds With AI Tools**](https://www.youtube.com/watch?v=OJpwmBUMfL8) (teddywang86, 1:22:23, recorded in 2025). Dev Walker, the director behind GLUMLOT, on how he makes his films. Short on time? Start at 43:40.
+
+- [19:51](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=1191): his two tools, and why he adds no more
+- [32:58](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=1978): reshaping music to fit the cut
+- [43:40](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=2620): from still to moving shot, and why small camera moves win
+- [48:33](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=2913): mixing wide, medium and close-up
+- [54:30](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=3270): transitions, and carrying movement across a cut
+
+The main points are written up in [Technicality](#/technicality).
+
 ## The recipe in one sentence
 
 **Put a figure from another world inside a format everyone knows, make them a character with one loud flaw and one hidden wound, and keep them talking: a joke every few seconds, one true moment near the end, and a reason to come back.**
@@ -63,7 +75,7 @@ Neither channel lets 10 seconds pass without a reason to stay.
 - **Elizabeth's beat is fact → royal reaction.** In [*My Kitchen Tour*](https://www.youtube.com/watch?v=HsTYnue0gEY&t=60), every chicken and egg is counted, and she adds: *"Then someone counts the people counting the eggs."* The fact teaches; the reaction makes it hers.
 - **JoyRender's beat is question → answer → twist.** An alien asks about countries and gets told [*"Same species, different flags."*](https://www.youtube.com/shorts/BHbtO-UJkZg)
 - **Short sentences.** Both channels average under 7 words per sentence (JoyRender 6.7, Elizabeth about 6). Deadpan, declarative, one idea each. Easy to caption, easy for an AI voice to deliver, impossible to misunderstand.
-- **Slow talk, fast cuts.** Elizabeth's long videos run about 95 words a minute, slow for YouTube, because every line gets a new shot: a servant's cameo, a room, an object.
+- **Slow talk, uneven cuts.** Elizabeth's long videos run about 95 words a minute, slow for YouTube. Long selfie shots (the Whitehall opening lasts 27 seconds without a visible cut) alternate with bursts of quick ones: a servant's cameo, a room, an object. See [Technicality](#/technicality/long).
 - **Real information.** Elizabeth's descriptions list "Real history in this video". Viewers leave knowing that Tudor floors were rushes and that mince pies held meat. Learning something is a reason to share.
 
 ## 5. One true moment near the end, then a joke
@@ -122,7 +134,7 @@ Built from Elizabeth's top three: Whitehall, Bathing, Get Ready With Me.
 | --- | --- | --- |
 | Frame | Vertical, faces fill the frame | Horizontal, handheld selfie-vlog: Kate is "filming" |
 | Look | Glossy 1950s Technicolor, saturated costumes and painted skies | Photoreal, real period interiors, candlelight and window light |
-| Editing | Shot, reverse shot: one line per shot | A new shot every line: rooms, objects, servants |
+| Editing | Shot, reverse shot, about 2.5 seconds each, with a rare long take | Long selfie shots broken up by quick looks at rooms, objects, servants |
 | Captions | Yellow serif words, burned in, centre-low | None burned in |
 | Thumbnail | A face plus 2–4 words in big red capitals ("DO LESS") | The queen holding or showing the topic: an orb, a sugar castle, a palace behind her. No text |
 | Consistency | Same era and grade, different faces | One face every time: white lead paint, red curls, ruff |

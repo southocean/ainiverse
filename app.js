@@ -55,6 +55,29 @@ async function lab() {
   main.innerHTML = md(text).replace('</article>', table + '</article>');
 }
 
+const TECH = [['start', 'Start here'], ['short', 'Short form'], ['long', 'Long form']];
+const clock = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+
+async function technicality(id) {
+  if (!TECH.some(t => t[0] === id)) return notFound();
+  const [text, data] = await Promise.all([get(`content/technicality/${id}.md`), get('data/rhythm.json', 'json')]);
+  const tabs = TECH.map(([k, name]) => `<a href="#/technicality/${k}"${k === id ? ' aria-current="page"' : ''}>${name}</a>`).join('');
+  main.innerHTML = `<nav class="sub" aria-label="Technicality">${tabs}</nav>` + md(text);
+  main.querySelectorAll('.rhythm').forEach(el => {
+    el.innerHTML = el.dataset.films.split(',').map(key => {
+      const f = data.films[key]; let at = 0;
+      const total = f.shots.reduce((a, b) => a + b, 0);
+      const mid = [...f.shots].sort((a, b) => a - b)[f.shots.length >> 1];
+      const bars = f.shots.map((len, i) => {
+        const label = `Shot ${i + 1}, starts ${clock(at)}, lasts ${len.toFixed(1)} s`;
+        const a = `<a style="flex-grow:${len}" href="https://www.youtube.com/watch?v=${esc(f.id)}&t=${Math.floor(at)}" title="${label}" aria-label="${label}"></a>`;
+        at += len; return a;
+      }).join('');
+      return `<figure><figcaption><b>${esc(f.title)}</b> <span>${esc(f.by)} · ${f.shots.length} shots in ${clock(total)} · typical shot ${mid.toFixed(1)} s</span></figcaption><div class="strip">${bars}</div></figure>`;
+    }).join('') + `<p class="note">${esc(data.note)}</p>`;
+  });
+}
+
 function notFound() { main.innerHTML = '<article class="md"><h1>Not rendered yet</h1><p><a href="#/">Back to the universes</a></p></article>'; }
 
 async function route() {
@@ -65,6 +88,7 @@ async function route() {
     if (!h) { mark('#/'); await home(); }
     else if (h.startsWith('u/')) { mark('#/'); await universe(h.slice(2)); }
     else if (h === 'toolkit') { mark('#/toolkit'); await page('content/toolkit.md'); }
+    else if (h === 'technicality' || h.startsWith('technicality/')) { mark('#/technicality'); await technicality(h.slice(13) || 'start'); }
     else if (h === 'lab') { mark('#/lab'); labIndex(); }
     else if (h === 'lab/joyrender') { mark('#/lab'); await lab(); }
     else if (h === 'lab/tudor') { mark('#/lab'); await tudor(); }
