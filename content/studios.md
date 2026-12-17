@@ -2,7 +2,7 @@
 
 # AI film studios: who is building a real business
 
-*16 studios with a company, paying clients, investors or distribution deals behind them. Checked on 17 December 2026.*
+*17 studios with a company, paying clients, investors or distribution deals behind them. Checked on 17 December 2026.*
 
 > **The short answer:** the biggest audiences are on phones, not in cinemas. No fully AI film we found has proved itself at the box office. **Most of these studios live on something else: software, adverts, training or production work.** The film is often the advert.
 
@@ -14,11 +14,12 @@
 
 <div id="studio-table"></div>
 
-**Four to watch closely:**
+**Five to watch closely:**
 
 - **Collective** is strong on both. Its Hanuman film on 25 December is the first big test of an AI film with a huge built-in audience.
 - **Fable and Gossip Goblin** go wide on 22 January. It shows whether an online following buys cinema tickets.
 - **Utopai** has the most money and no released film. 2027 decides everything.
+- **Toonstar** already has the viewers, and is adding a YouTuber with over 125 million followers.
 - **Holywater** is the nearest to our short-form plan. [Its own study](https://cveintiuno.com/futuro-sintetico-para-el-vertical) says AI series turn viewers into customers about as well as live-action ones.
 
 <h2 id="calendar">Coming up</h2>
@@ -27,6 +28,7 @@
 | --- | --- | --- | --- |
 | 25 Dec 2026 | [Chiranjeevi Hanuman](https://moviereleaseradar.com/movie/chiranjeevi-hanuman-the-eternal/) | Collective, India | Listed, but moved several times |
 | 22 Jan 2027 | [Gods Don't Give Gifts](https://www.the-numbers.com/movie/Gods-Dont-Give-Gifts-(2026)), wide | Fable | Announced |
+| Early 2027 | [The Guild](https://deadline.com/2026/11/youtuber-topper-guild-toonstar-animated-series-1237226415/), a YouTube cartoon | Toonstar | Reported, no exact date |
 | Early 2027 | [Critterz](https://www.documentarytube.com/blog/openais-ai-animated-movie-critterz-missed-its-cannes-debut-heres-what-happened/) | Vertigo and Native Foreign, with OpenAI | Only discussed. It missed Cannes in May. |
 | Spring 2027 | [Mr. Unknown](https://www.yahoo.com/entertainment/movies/articles/ai-realized-faith-based-film-184110797.html), a faith film | TGA Productions | Has a US distributor |
 | 2027 | [Three films](https://lumienai.com/news/utopai-60-million-funding-ai-films-theaters-2026) | Utopai | Plan |
@@ -54,7 +56,7 @@
 
 | What they sell | Who does it |
 | --- | --- |
-| Their production software | Higgsfield, Utopai, Asteria, Invisible Universe, Shuimu, Collective |
+| Their production software | Higgsfield, Runway, Utopai, Asteria, Invisible Universe, Shuimu, Collective |
 | Adverts and work for others | Secret Level, Wonder, Innovative Dreams, Toonstar, Holywater |
 | Training | Promise, Secret Level, Wonder |
 | Subscriptions from viewers | Holywater. The only one here with clear money from its audience. |

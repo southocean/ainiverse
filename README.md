@@ -13,7 +13,7 @@ Live site: https://southocean.github.io/ainiverse/
 - `content/characters.md`: the casting brainstorm: who could lead, who is taken and how they do, who is parked and why (16 Dec 2026).
 - `data/market.json`: channels, top videos and notes for four famous figures, drawn at `#/characters/market` (17 Dec 2026).
 - `content/patterns.md` and `data/consistency.json`: 14 rival channels ranked by consistent success, with views, likes and comments per video, drawn at `#/characters/patterns` (17 Dec 2026).
-- `content/studios.md` and `data/studios.json`: 16 AI film studios scored and ranked, drawn at `#/characters/studios` (17 Dec 2026).
+- `content/studios.md` and `data/studios.json`: 17 AI film studios scored and ranked, drawn at `#/characters/studios` (17 Dec 2026).
 - `content/toolkit.md`: the recipe for a good video, distilled from the channels in the lab, with examples.
 - `content/technicality/*.md`: how the videos are made, step by step: start here, short form, long form. `data/rhythm.json` holds the measured shot lengths drawn on those pages.
 - `content/lab/*.md` and `data/lab/*.json`: video-by-video studies of JOYRENDER (48 Shorts) and Queen Elizabeth I (41 videos). Titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and only short lines are quoted.

@@ -35,11 +35,11 @@
    "country": "US",
    "audience": 5,
    "business": 4,
-   "news": 2,
-   "dated": 1,
+   "news": 5,
+   "dated": 3,
    "what": "AI-assisted cartoon studio, best known for StEvEn & Parker on YouTube.",
    "now": "It claims 175 million views in one month and 16 million viewers a week. Signed with the talent agency WME.",
-   "next": "A multi-year deal to turn HarperCollins books into shows, starting with The Friendship List. No date.",
+   "next": "Making The Guild with YouTuber Topper Guild, who has over 125 million followers. It is expected on YouTube in early 2027. Also up to 12 kids' series with the Gotham Group, and shows based on HarperCollins books.",
    "genre": "Comedy cartoons",
    "selling": "Fast, cheap episodes with human writers and artists",
    "viewers": "Children and teenagers",
@@ -56,6 +56,14 @@
     {
      "t": "Hollywood Reporter",
      "u": "https://www.hollywoodreporter.com/business/business-news/ai-powered-animation-studio-toonstar-wme-exclusive-1236260904/"
+    },
+    {
+     "t": "Deadline, Nov 2026",
+     "u": "https://deadline.com/2026/11/youtuber-topper-guild-toonstar-animated-series-1237226415/"
+    },
+    {
+     "t": "Variety, Gotham deal",
+     "u": "https://variety.com/2026/artisans/news/the-gotham-group-and-toonstar-new-animated-series-1236921611/"
     }
    ]
   },
@@ -117,7 +125,7 @@
    "news": 5,
    "dated": 1,
    "what": "An AI video tool company that also makes its own films and series.",
-   "now": "A reported $333 million yearly revenue pace, from tools. Its top original series we saw shows 388K views.",
+   "now": "It said in September 2026 that revenue had reached a pace of $1 billion a year. That comes from tools, and nobody outside has checked it. Its top original series we saw shows 388K views.",
    "next": "Reported to be raising at about $15 billion. No dated film found.",
    "genre": "Action, fantasy",
    "selling": "Showing what its own tools can do: a 95-minute film for under $500K",
@@ -135,6 +143,10 @@
     {
      "t": "Hell Grind",
      "u": "https://en.wikipedia.org/wiki/Hell_Grind"
+    },
+    {
+     "t": "Revenue claim",
+     "u": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate"
     }
    ]
   },
@@ -410,6 +422,27 @@
     {
      "t": "JoongAng Daily, Dec 2026",
      "u": "https://www.koreajoongangdaily.com/lifestyle/slick-visuals-arent-enough-korean-ai-features-struggle-at-box-office/13005496"
+    }
+   ]
+  },
+  {
+   "name": "Runway Studios",
+   "country": "US",
+   "audience": 1,
+   "business": 5,
+   "news": 4,
+   "dated": 1,
+   "what": "The studio side of the AI video company Runway.",
+   "now": "Runway was valued at $5.3 billion in early 2026. We found no series or feature with audience numbers.",
+   "next": "In June 2026 Lionsgate took a stake. Together they plan a short series based on Lionsgate films. No title or date.",
+   "genre": "Short series from known films",
+   "selling": "A Hollywood studio lends its famous titles",
+   "viewers": "Fans of existing film series",
+   "side": "AI video software, which is the main business",
+   "sources": [
+    {
+     "t": "Variety",
+     "u": "https://variety.com/2026/film/news/lionsgate-equity-stake-runway-ai-franchises-for-ai-show-1236775590/"
     }
    ]
   }
