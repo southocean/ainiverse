@@ -145,6 +145,10 @@ Marie Curie was considered too, but we have no reading figure for her.
 
 Best and latest are **long videos only**.
 
+**[Who succeeds consistently, and why →](#/characters/patterns)** 14 channels ranked, and what separates a hit from a following.
+
+**[Market research: Marie Antoinette, Cleopatra, Napoleon and Henry VIII →](#/characters/market)** Every channel we found for these four, their top videos, and what they are doing.
+
 **Working**
 
 | Figure | Channel | Subscribers | Best | Status |
@@ -160,6 +164,7 @@ Best and latest are **long videos only**.
 | Figure | Channel | Subscribers | Best | Latest |
 | --- | --- | --- | --- | --- |
 | Marie Antoinette | [@VersaillesWithMarie](https://www.youtube.com/@VersaillesWithMarie) | 4,810 | 350K | 5K |
+| Marie Antoinette | [@marie.antoinette.vlogss](https://www.youtube.com/@marie.antoinette.vlogss) | 4,240 | 201K | 14K |
 | Marie Antoinette | [@MarieFromVersailles](https://www.youtube.com/@MarieFromVersailles) | 3,540 | 27K | 7K |
 | Marie Antoinette | [@marie.at.versailles](https://www.youtube.com/@marie.at.versailles) | 800 | 26K | 1K |
 | Several royals | [@TheRoyalDiariess](https://www.youtube.com/@TheRoyalDiariess) | 2,990 | 17K | 349 |

@@ -1,0 +1,847 @@
+{
+ "collected": "17 December 2026",
+ "channels": [
+  {
+   "name": "Elizabeth I",
+   "handle": "tudor.with.elizabeth",
+   "subscribers": 168000,
+   "videos": [
+    {
+     "id": "P-DRR0KYqfk",
+     "title": "The Spanish Armada Invasion, 1588",
+     "views": 812636,
+     "likes": 28191,
+     "comments": 2300,
+     "date": "2026-10-23",
+     "promise": "story"
+    },
+    {
+     "id": "qFFb-xZ72lw",
+     "title": "Get ready with me, 1580s",
+     "views": 1095701,
+     "likes": 32487,
+     "comments": 2300,
+     "date": "2026-10-26",
+     "promise": "routine"
+    },
+    {
+     "id": "Tcqa0sk3DCY",
+     "title": "I signed the Execution Warrant",
+     "views": 786684,
+     "likes": 19880,
+     "comments": 1600,
+     "date": "2026-10-29",
+     "promise": "story"
+    },
+    {
+     "id": "6YH9xNmQ0qU",
+     "title": "My Bathing Routine, 1588",
+     "views": 1166565,
+     "likes": 28818,
+     "comments": 2200,
+     "date": "2026-11-01",
+     "promise": "routine"
+    },
+    {
+     "id": "4vUZRPsFCdo",
+     "title": "The Palace You Can Never Visit",
+     "views": 2206488,
+     "likes": 32037,
+     "comments": 2000,
+     "date": "2026-11-04",
+     "promise": "tour"
+    },
+    {
+     "id": "7pNAT0ce5nM",
+     "title": "My Coronation, 1559",
+     "views": 769997,
+     "likes": 21841,
+     "comments": 1500,
+     "date": "2026-11-08",
+     "promise": "story"
+    },
+    {
+     "id": "HsTYnue0gEY",
+     "title": "My Kitchen Tour, 1588",
+     "views": 452626,
+     "likes": 14569,
+     "comments": 933,
+     "date": "2026-11-11",
+     "promise": "tour"
+    },
+    {
+     "id": "MDYs5nCW93A",
+     "title": "The Man I Couldn't Marry",
+     "views": 468687,
+     "likes": 15959,
+     "comments": 943,
+     "date": "2026-11-18",
+     "promise": "story"
+    }
+   ],
+   "typical": 799660,
+   "weakest": 452626,
+   "likes100": 2.5
+  },
+  {
+   "name": "Chloe VS History",
+   "handle": "ChloeVSHistory",
+   "subscribers": 450000,
+   "videos": [
+    {
+     "id": "aaua5ghidk0",
+     "title": "Ancient Rome",
+     "views": 1685401,
+     "likes": 65118,
+     "comments": 5600,
+     "date": "2026-03-23",
+     "promise": "visit"
+    },
+    {
+     "id": "HZRdKlOHogk",
+     "title": "The Titanic, 1912",
+     "views": 3415443,
+     "likes": 114396,
+     "comments": 10000,
+     "date": "2026-04-14",
+     "promise": "visit"
+    },
+    {
+     "id": "-Sd1stYQp-c",
+     "title": "Tudor London, 1536",
+     "views": 3292653,
+     "likes": 110335,
+     "comments": 6000,
+     "date": "2026-05-15",
+     "promise": "visit"
+    },
+    {
+     "id": "moKQeOMHqYA",
+     "title": "Ice Age, 30,000 BC",
+     "views": 615871,
+     "likes": 26360,
+     "comments": 1900,
+     "date": "2026-06-02",
+     "promise": "visit"
+    },
+    {
+     "id": "GJKU9qYGjN8",
+     "title": "Ancient Egypt, 2400 BC",
+     "views": 878949,
+     "likes": 33839,
+     "comments": 3200,
+     "date": "2026-06-15",
+     "promise": "visit"
+    },
+    {
+     "id": "ta0xLjMXJ1s",
+     "title": "D-Day, 1944",
+     "views": 561857,
+     "likes": 19029,
+     "comments": 2400,
+     "date": "2026-07-09",
+     "promise": "visit"
+    },
+    {
+     "id": "dx2T6kDh98g",
+     "title": "Edo Japan, 1657",
+     "views": 528840,
+     "likes": 17050,
+     "comments": 1600,
+     "date": "2026-08-07",
+     "promise": "visit"
+    },
+    {
+     "id": "WZeT91jsFTw",
+     "title": "Pompeii, the last 48 hours",
+     "views": 307178,
+     "likes": 9023,
+     "comments": 1000,
+     "date": "2026-10-25",
+     "promise": "visit"
+    },
+    {
+     "id": "N2u-wd7OKek",
+     "title": "Christmas in Victorian London",
+     "views": 1308611,
+     "likes": 22195,
+     "comments": 2000,
+     "date": "2026-11-27",
+     "promise": "visit"
+    }
+   ],
+   "typical": 878949,
+   "weakest": 307178,
+   "likes100": 3.3
+  },
+  {
+   "name": "Charles II of Spain",
+   "handle": "TheHabsburgKing",
+   "subscribers": 25000,
+   "videos": [
+    {
+     "id": "Lwehtn__eTA",
+     "title": "My Family Married Each Other",
+     "views": 1333450,
+     "likes": 18579,
+     "comments": 897,
+     "date": "2026-11-03",
+     "promise": "strange"
+    },
+    {
+     "id": "VEucR1gKyzs",
+     "title": "Disgusting Things That Were Normal At My Court",
+     "views": 1014812,
+     "likes": 11157,
+     "comments": 627,
+     "date": "2026-11-07",
+     "promise": "strange"
+    },
+    {
+     "id": "mLjUUE_GMgo",
+     "title": "I Snuck Out Of My Palace For One Day",
+     "views": 390357,
+     "likes": 9461,
+     "comments": 1000,
+     "date": "2026-11-11",
+     "promise": "story"
+    },
+    {
+     "id": "TEfiLn2x3WE",
+     "title": "I Took My Wife On A Date",
+     "views": 83129,
+     "likes": 2082,
+     "comments": 313,
+     "date": "2026-12-15",
+     "promise": "story"
+    }
+   ],
+   "typical": 1014812,
+   "weakest": 390357,
+   "likes100": 1.5
+  },
+  {
+   "name": "Queen Victoria",
+   "handle": "victorian.with.victoria",
+   "subscribers": 38900,
+   "videos": [
+    {
+     "id": "7LbxRRaCHDc",
+     "title": "I Had to Propose to My Own Husband",
+     "views": 414289,
+     "likes": 11472,
+     "comments": 806,
+     "date": "2026-11-02",
+     "promise": "story"
+    },
+    {
+     "id": "y_-ua12HRLA",
+     "title": "My Mother Kept Me Prisoner",
+     "views": 154164,
+     "likes": 3498,
+     "comments": 190,
+     "date": "2026-11-19",
+     "promise": "story"
+    },
+    {
+     "id": "v6Y83GKL-nk",
+     "title": "How I Gave You Christmas",
+     "views": 92436,
+     "likes": 2650,
+     "comments": 207,
+     "date": "2026-11-27",
+     "promise": "story"
+    }
+   ],
+   "typical": 154164,
+   "weakest": 92436,
+   "likes100": 2.7
+  },
+  {
+   "name": "Vlad the Impaler",
+   "handle": "Hisvladness",
+   "subscribers": 23800,
+   "videos": [
+    {
+     "id": "Ky8xefx4vt8",
+     "title": "Things You Should Never Do At My Castle",
+     "views": 333184,
+     "likes": 6444,
+     "comments": 567,
+     "date": "2026-11-13",
+     "promise": "strange"
+    },
+    {
+     "id": "YlJ_M647k8A",
+     "title": "Vampire Things That Are Normal At My Castle",
+     "views": 242030,
+     "likes": 6962,
+     "comments": 697,
+     "date": "2026-11-16",
+     "promise": "strange"
+    },
+    {
+     "id": "4Nd22YrKS7Q",
+     "title": "9 Jobs At My Court You Wouldn't Do For Any Money",
+     "views": 143015,
+     "likes": 3069,
+     "comments": 203,
+     "date": "2026-11-17",
+     "promise": "strange"
+    },
+    {
+     "id": "wkzTQyavez4",
+     "title": "7 People Who Did Me Wrong. And I'm the Evil One?",
+     "views": 254566,
+     "likes": 4816,
+     "comments": 462,
+     "date": "2026-11-23",
+     "promise": "story"
+    },
+    {
+     "id": "5BpZd_PfGW4",
+     "title": "Why Nobody In My Castle Sleeps Alone In Winter",
+     "views": 222976,
+     "likes": 5999,
+     "comments": 512,
+     "date": "2026-11-30",
+     "promise": "strange"
+    },
+    {
+     "id": "6yZzVgNr0Iw",
+     "title": "7 Vampire Stories That Are Actually True",
+     "views": 57565,
+     "likes": 2233,
+     "comments": 183,
+     "date": "2026-12-03",
+     "promise": "strange"
+    }
+   ],
+   "typical": 232503,
+   "weakest": 57565,
+   "likes100": 2.4
+  },
+  {
+   "name": "Nero",
+   "handle": "EmperorNeroVlog",
+   "subscribers": 2350,
+   "videos": [
+    {
+     "id": "14JojCjyDww",
+     "title": "My GOLDEN HOUSE Tour, AD 68",
+     "views": 139060,
+     "likes": 2297,
+     "comments": 306,
+     "date": "2026-11-19",
+     "promise": "tour"
+    },
+    {
+     "id": "Wa6eeUmF8SM",
+     "title": "My MORNING ROUTINE, AD 68",
+     "views": 91507,
+     "likes": 1435,
+     "comments": 121,
+     "date": "2026-12-01",
+     "promise": "routine"
+    },
+    {
+     "id": "aHocNQlm5WU",
+     "title": "Meet MY FAMILY, AD 68",
+     "views": 29934,
+     "likes": 613,
+     "comments": 63,
+     "date": "2026-12-05",
+     "promise": "story"
+    },
+    {
+     "id": "QnOsPC-tzCU",
+     "title": "I Visited My Uncle CALIGULA, AD 40",
+     "views": 42182,
+     "likes": 574,
+     "comments": 107,
+     "date": "2026-12-11",
+     "promise": "story"
+    }
+   ],
+   "typical": 66844,
+   "weakest": 29934,
+   "likes100": 1.6
+  },
+  {
+   "name": "Nicholas II",
+   "handle": "romanov.with.nicholas",
+   "subscribers": 2720,
+   "videos": [
+    {
+     "id": "pcvaG9l29fs",
+     "title": "How the Last Tsar of Russia Proposed",
+     "views": 18328,
+     "likes": 664,
+     "comments": 87,
+     "date": "2026-11-14",
+     "promise": "story"
+    },
+    {
+     "id": "lWXD-l5ZkvA",
+     "title": "Christmas With the Last Tsar of Russia",
+     "views": 105077,
+     "likes": 2875,
+     "comments": 754,
+     "date": "2026-11-30",
+     "promise": "routine"
+    },
+    {
+     "id": "ryr8eu313x8",
+     "title": "I Got a Tattoo in Japan. Then They Tried to Kill Me",
+     "views": 14918,
+     "likes": 576,
+     "comments": 103,
+     "date": "2026-12-09",
+     "promise": "story"
+    }
+   ],
+   "typical": 18328,
+   "weakest": 14918,
+   "likes100": 3.0
+  },
+  {
+   "name": "Henry VIII",
+   "handle": "tudor.with.henryviii",
+   "subscribers": 2340,
+   "videos": [
+    {
+     "id": "RW-n1Eym3m0",
+     "title": "Weird Things That Were Normal In My Palace",
+     "views": 47233,
+     "likes": 1032,
+     "comments": 129,
+     "date": "2026-11-11",
+     "promise": "strange"
+    },
+    {
+     "id": "b6w9dCcv17o",
+     "title": "The Truth About My Tudor Diet",
+     "views": 28033,
+     "likes": 771,
+     "comments": 101,
+     "date": "2026-11-13",
+     "promise": "routine"
+    },
+    {
+     "id": "ZA-tEaA4-a4",
+     "title": "Why I Married Six Times",
+     "views": 93251,
+     "likes": 759,
+     "comments": 85,
+     "date": "2026-11-19",
+     "promise": "story"
+    },
+    {
+     "id": "4ySIDs67LB4",
+     "title": "The Day I Nearly Died",
+     "views": 12319,
+     "likes": 237,
+     "comments": 17,
+     "date": "2026-11-26",
+     "promise": "story"
+    }
+   ],
+   "typical": 37633,
+   "weakest": 12319,
+   "likes100": 1.5
+  },
+  {
+   "name": "Mary, Queen of Scots",
+   "handle": "maryqueenofvlogs",
+   "subscribers": 2210,
+   "videos": [
+    {
+     "id": "QMczDs30B_4",
+     "title": "My cousin says I wanted her dead. Here is my version.",
+     "views": 18905,
+     "likes": 581,
+     "comments": 80,
+     "date": "2026-10-30",
+     "promise": "story"
+    },
+    {
+     "id": "XdSpnZzWZbA",
+     "title": "My brother is in a mood. So I brought an army.",
+     "views": 19862,
+     "likes": 540,
+     "comments": 74,
+     "date": "2026-11-03",
+     "promise": "story"
+    },
+    {
+     "id": "4LfIY5byfXc",
+     "title": "My cousin says she has 1,500 rooms. I have two.",
+     "views": 55622,
+     "likes": 641,
+     "comments": 73,
+     "date": "2026-11-08",
+     "promise": "tour"
+    },
+    {
+     "id": "0yMfVm6ZOTo",
+     "title": "I went undercover in my own kingdom.",
+     "views": 1379,
+     "likes": 45,
+     "comments": 5,
+     "date": "2026-11-30",
+     "promise": "story"
+    }
+   ],
+   "typical": 19384,
+   "weakest": 1379,
+   "likes100": 1.9
+  },
+  {
+   "name": "Louis XIV",
+   "handle": "versailles-with-louis",
+   "subscribers": 1750,
+   "videos": [
+    {
+     "id": "RaXTl6y-kto",
+     "title": "My Morning Routine, 1686",
+     "views": 37814,
+     "likes": 567,
+     "comments": 46,
+     "date": "2026-11-16",
+     "promise": "routine"
+    },
+    {
+     "id": "dbYpaiKT6_I",
+     "title": "The Palace You Can Never Live In",
+     "views": 64810,
+     "likes": 629,
+     "comments": 31,
+     "date": "2026-11-20",
+     "promise": "tour"
+    },
+    {
+     "id": "vQOZWSlg4_4",
+     "title": "What Happened to My Teeth",
+     "views": 25384,
+     "likes": 452,
+     "comments": 25,
+     "date": "2026-11-23",
+     "promise": "strange"
+    },
+    {
+     "id": "f0JLZ4iPk1I",
+     "title": "What I Eat in a Day at Versailles",
+     "views": 26352,
+     "likes": 477,
+     "comments": 28,
+     "date": "2026-11-26",
+     "promise": "routine"
+    },
+    {
+     "id": "bzN4pY_9Lx8",
+     "title": "Disgusting Things That Were Normal at Versailles",
+     "views": 84438,
+     "likes": 728,
+     "comments": 36,
+     "date": "2026-11-29",
+     "promise": "strange"
+    },
+    {
+     "id": "ruUPEzaResk",
+     "title": "Only I Can Wear Red Heels",
+     "views": 20341,
+     "likes": 323,
+     "comments": 28,
+     "date": "2026-12-03",
+     "promise": "routine"
+    },
+    {
+     "id": "ti_nZHYI6bY",
+     "title": "There Is No Christmas Tree at Versailles",
+     "views": 14830,
+     "likes": 347,
+     "comments": 42,
+     "date": "2026-12-07",
+     "promise": "routine"
+    },
+    {
+     "id": "NWCY_t1jm_c",
+     "title": "I Know Who the Man in the Iron Mask Is",
+     "views": 8280,
+     "likes": 266,
+     "comments": 27,
+     "date": "2026-12-11",
+     "promise": "story"
+    },
+    {
+     "id": "CiAJhWuzPGU",
+     "title": "He Threw Me a Party. I Arrested Him.",
+     "views": 6971,
+     "likes": 264,
+     "comments": 23,
+     "date": "2026-12-15",
+     "promise": "story"
+    }
+   ],
+   "typical": 25868,
+   "weakest": 8280,
+   "likes100": 1.4
+  },
+  {
+   "name": "Marie Antoinette",
+   "handle": "VersaillesWithMarie",
+   "subscribers": 4830,
+   "videos": [
+    {
+     "id": "r-f3wc7cVsU",
+     "title": "I Tried To Escape The Revolution In Disguise",
+     "views": 38732,
+     "likes": 570,
+     "comments": 53,
+     "date": "2026-11-11",
+     "promise": "story"
+    },
+    {
+     "id": "OXBX2ZWsIGA",
+     "title": "The Secret Rooms Of Versailles You're Not Allowed To See",
+     "views": 130386,
+     "likes": 1191,
+     "comments": 85,
+     "date": "2026-11-17",
+     "promise": "tour"
+    },
+    {
+     "id": "HyBapjdhAq0",
+     "title": "Disgusting Things That Were Normal At Versailles",
+     "views": 352184,
+     "likes": 3160,
+     "comments": 209,
+     "date": "2026-11-20",
+     "promise": "strange"
+    },
+    {
+     "id": "d9mfNQMzPEc",
+     "title": "The Night They Broke Into My Bedroom",
+     "views": 17042,
+     "likes": 210,
+     "comments": 8,
+     "date": "2026-11-30",
+     "promise": "story"
+    },
+    {
+     "id": "ZaYwJj59zp8",
+     "title": "I'm Hiring At Versailles: Which Job Would You Get?",
+     "views": 5579,
+     "likes": 147,
+     "comments": 23,
+     "date": "2026-12-05",
+     "promise": "other"
+    }
+   ],
+   "typical": 38732,
+   "weakest": 5579,
+   "likes100": 1.0
+  },
+  {
+   "name": "Cleopatra",
+   "handle": "cleopatras.chronicles",
+   "subscribers": 1300,
+   "videos": [
+    {
+     "id": "7okHMWl1JJY",
+     "title": "Packing for Rome With Me, 46 BC",
+     "views": 9960,
+     "likes": 181,
+     "comments": 14,
+     "date": "2026-11-16",
+     "promise": "routine"
+    },
+    {
+     "id": "Lsu6G_k_nl8",
+     "title": "Rating My 4 Husbands",
+     "views": 7258,
+     "likes": 184,
+     "comments": 9,
+     "date": "2026-11-22",
+     "promise": "story"
+    },
+    {
+     "id": "FABQ0jUmFz4",
+     "title": "Get Ready With Me, 40 BC",
+     "views": 69737,
+     "likes": 996,
+     "comments": 32,
+     "date": "2026-12-03",
+     "promise": "routine"
+    },
+    {
+     "id": "p61dp09Hkmk",
+     "title": "The Palace You Can Never Visit (40 BC)",
+     "views": 22639,
+     "likes": 378,
+     "comments": 28,
+     "date": "2026-12-08",
+     "promise": "tour"
+    },
+    {
+     "id": "rUu5iMl1sy0",
+     "title": "My Secret Visit to the Market (With Antony)",
+     "views": 10938,
+     "likes": 203,
+     "comments": 19,
+     "date": "2026-12-12",
+     "promise": "other"
+    }
+   ],
+   "typical": 10938,
+   "weakest": 7258,
+   "likes100": 1.6
+  },
+  {
+   "name": "Napoleon",
+   "handle": "NapoleonVlog-z9i",
+   "subscribers": 1300,
+   "videos": [
+    {
+     "id": "McMJQFqa6WU",
+     "title": "My Bathing Routine, 1806",
+     "views": 5663,
+     "likes": 158,
+     "comments": 13,
+     "date": "2026-11-20",
+     "promise": "routine"
+    },
+    {
+     "id": "hH-w9gkMO0o",
+     "title": "Disgusting Things That Were Normal At My Court",
+     "views": 11368,
+     "likes": 230,
+     "comments": 17,
+     "date": "2026-11-24",
+     "promise": "strange"
+    },
+    {
+     "id": "r2-VCAGj3jo",
+     "title": "The Palace You Can Never Visit, 1806",
+     "views": 23910,
+     "likes": 353,
+     "comments": 17,
+     "date": "2026-11-28",
+     "promise": "tour"
+    },
+    {
+     "id": "5tpYDtTav-o",
+     "title": "What I Eat In A Day As Emperor, 1809",
+     "views": 27402,
+     "likes": 457,
+     "comments": 20,
+     "date": "2026-12-01",
+     "promise": "routine"
+    },
+    {
+     "id": "j65jL0Wp2G8",
+     "title": "House Tour: My Prison on St Helena, 1816",
+     "views": 73445,
+     "likes": 780,
+     "comments": 81,
+     "date": "2026-12-04",
+     "promise": "tour"
+    },
+    {
+     "id": "XINbq4J51sA",
+     "title": "I Was Attacked by 3,000 Rabbits, 1807",
+     "views": 2381,
+     "likes": 53,
+     "comments": 5,
+     "date": "2026-12-07",
+     "promise": "story"
+    },
+    {
+     "id": "CEDPhLu7NiE",
+     "title": "My Height Is British Propaganda, 1805",
+     "views": 3540,
+     "likes": 64,
+     "comments": 2,
+     "date": "2026-12-10",
+     "promise": "other"
+    },
+    {
+     "id": "hyoi_kJ-3ZY",
+     "title": "Getting Ready for My Coronation, 1804",
+     "views": 1202,
+     "likes": 35,
+     "comments": 4,
+     "date": "2026-12-13",
+     "promise": "routine"
+    },
+    {
+     "id": "VkYjOYj645M",
+     "title": "Josephine Never Answers My Letters, 1796",
+     "views": 528,
+     "likes": 28,
+     "comments": 4,
+     "date": "2026-12-16",
+     "promise": "story"
+    }
+   ],
+   "typical": 11368,
+   "weakest": 2381,
+   "likes100": 1.4
+  },
+  {
+   "name": "Benjamin Franklin",
+   "handle": "TheHundredDollarMan",
+   "subscribers": 1050,
+   "videos": [
+    {
+     "id": "R3OtbbkNiaY",
+     "title": "Disgusting Things Normal In 1778 America",
+     "views": 1488,
+     "likes": 86,
+     "comments": 9,
+     "date": "2026-11-19",
+     "promise": "strange"
+    },
+    {
+     "id": "70gcdKQm5js",
+     "title": "I Tried To Catch Lightning... Bad Idea",
+     "views": 7477,
+     "likes": 142,
+     "comments": 44,
+     "date": "2026-11-22",
+     "promise": "story"
+    },
+    {
+     "id": "WBVq7w4byMw",
+     "title": "I Refused to Wear a Wig to Meet the King of France",
+     "views": 83152,
+     "likes": 1093,
+     "comments": 157,
+     "date": "2026-11-28",
+     "promise": "story"
+    },
+    {
+     "id": "lDumaObx298",
+     "title": "I Proposed at 74 to a Woman With 18 Cats, 1780",
+     "views": 6456,
+     "likes": 158,
+     "comments": 48,
+     "date": "2026-12-04",
+     "promise": "story"
+    },
+    {
+     "id": "c5xQ1BLrzQk",
+     "title": "I Tried to Be Perfect for 24 Hours in Paris",
+     "views": 2991,
+     "likes": 70,
+     "comments": 18,
+     "date": "2026-12-10",
+     "promise": "story"
+    }
+   ],
+   "typical": 6456,
+   "weakest": 1488,
+   "likes100": 1.5
+  }
+ ]
+}
