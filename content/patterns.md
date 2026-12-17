@@ -1,4 +1,4 @@
-<p><a href="#/characters">← Characters</a> · <a href="#/characters/market">Market research</a></p>
+<p><a href="#/characters">← Characters</a> · <a href="#/characters/market">Market research</a> · <a href="#/characters/studios">AI film studios</a></p>
 
 # Who succeeds consistently, and why
 

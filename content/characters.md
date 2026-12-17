@@ -145,6 +145,8 @@ Marie Curie was considered too, but we have no reading figure for her.
 
 Best and latest are **long videos only**.
 
+**[AI film studios →](#/characters/studios)** 16 real businesses ranked, what is coming, and how they make money.
+
 **[Who succeeds consistently, and why →](#/characters/patterns)** 14 channels ranked, and what separates a hit from a following.
 
 **[Market research: Marie Antoinette, Cleopatra, Napoleon and Henry VIII →](#/characters/market)** Every channel we found for these four, their top videos, and what they are doing.

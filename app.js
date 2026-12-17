@@ -49,7 +49,7 @@ async function market() {
   const best = f => Math.max(...f.channels.flatMap(c => c.top.map(v => v.views)));
   const rows = d.figures.map(f => `<tr><td><a href="#${f.id}"><b>${esc(f.name)}</b></a></td><td class="n">${fmt(f.wiki)}</td><td class="n">${f.channels.length + f.small.length}</td><td class="n">${subs(Math.max(...f.channels.map(c => c.subscribers)))}</td><td class="n">${fmt(best(f))}</td></tr>`).join('');
   const figures = d.figures.map(f => `<h2 id="${f.id}">${esc(f.name)}</h2><p><strong>${esc(f.summary)}</strong></p><p>What they are doing:</p>${marked.parse(f.doing.map(x => '- ' + x).join('\n'))}<div class="chans">${f.channels.map(channel).join('')}</div>${f.small.length ? `<p class="small"><b>Also tried, with the most views we saw on one video:</b> ${f.small.map(([h, v]) => `<a href="https://www.youtube.com/@${esc(h)}">@${esc(h)}</a> ${esc(v)}`).join(' · ')}</p>` : ''}`).join('');
-  main.innerHTML = `<article class="md"><p><a href="#/characters">← Characters</a> · <a href="#/characters/patterns">Who succeeds consistently, and why</a></p><h1>Market research: who already makes these figures</h1>
+  main.innerHTML = `<article class="md"><p><a href="#/characters">← Characters</a> · <a href="#/characters/patterns">Who succeeds consistently, and why</a> · <a href="#/characters/studios">AI film studios</a></p><h1>Market research: who already makes these figures</h1>
     <p><em>Four famous figures and the YouTube channels where they vlog their own lives. Numbers from ${esc(d.collected)}.</em></p>
     <div class="tbl cat"><table><thead><tr><th>Figure</th><th>Wikipedia readers a year</th><th>Channels found</th><th>Most subscribers</th><th>Best long video</th></tr></thead><tbody>${rows}</tbody></table></div>
     <p><strong>The pattern:</strong> one video can take off, but no channel here has turned a hit into a following. The topics that travel are disgust, secrets, marriage and downfall.</p>
@@ -71,6 +71,18 @@ async function patterns() {
     <div class="tbl cat"><table><thead><tr><th>#</th><th>Channel</th><th>Subscribers</th><th>Vlogs</th><th>Typical views</th><th>Weakest</th><th>Best</th><th>Likes per 100 views</th></tr></thead><tbody>${table}</tbody></table></div>`;
   const tip = document.getElementById('tip');
   main.querySelectorAll('.dot').forEach(a => a.onmouseenter = a.onfocus = () => { tip.textContent = a.dataset.tip; });
+  jumps();
+}
+
+async function studios() {
+  const [text, d] = await Promise.all([get('content/studios.md'), get('data/studios.json', 'json')]);
+  main.innerHTML = md(text);
+  const now = s => s.audience + s.business, next = s => s.news + s.dated, id = s => 's-' + s.name.toLowerCase().replace(/[^a-z]+/g, '-');
+  const bar = v => `<span class="score"><i style="width:${v * 10}%"></i></span> <b>${v}</b>`;
+  const ranked = [...d.studios].sort((a, b) => now(b) + next(b) - now(a) - next(a) || next(b) - next(a));
+  document.getElementById('studio-table').innerHTML = `<div class="tbl cat"><table><thead><tr><th>#</th><th>Studio</th><th>Now</th><th>Next</th><th>Makes</th><th>Country</th></tr></thead><tbody>${ranked.map((s, i) => `<tr><td class="n">${i + 1}</td><td><a href="#${id(s)}"><b>${esc(s.name)}</b></a></td><td class="sc">${bar(now(s))}</td><td class="sc">${bar(next(s))}</td><td>${esc(s.genre)}</td><td>${esc(s.country)}</td></tr>`).join('')}</tbody></table></div>`;
+  const row = (k, v) => `<p><b>${k}:</b> ${esc(v)}</p>`;
+  document.getElementById('studio-cards').innerHTML = ranked.map((s, i) => `<section class="chan" id="${id(s)}"><h3>${i + 1}. ${esc(s.name)} <small>${esc(s.country)}</small></h3><p>${esc(s.what)}</p>${row('Now', s.now)}${row('Next', s.next)}${row('Selling point', s.selling)}${row('Audience', s.viewers)}${row('Side business', s.side)}<p class="stats">Audience ${s.audience}/5 · Business ${s.business}/5 · Recent news ${s.news}/5 · Dated releases ${s.dated}/5</p><p class="stats">${s.sources.map(x => `<a href="${esc(x.u)}">${esc(x.t)}</a>`).join(' · ')}</p></section>`).join('');
   jumps();
 }
 
@@ -136,6 +148,7 @@ async function route() {
     else if (h.startsWith('u/')) { mark('#/'); await universe(h.slice(2)); }
     else if (h === 'toolkit') { mark('#/toolkit'); await page('content/toolkit.md'); }
     else if (h === 'characters') { mark('#/characters'); await page('content/characters.md'); jumps(); }
+    else if (h === 'characters/studios') { mark('#/characters'); await studios(); }
     else if (h === 'characters/patterns') { mark('#/characters'); await patterns(); }
     else if (h === 'characters/market') { mark('#/characters'); await market(); }
     else if (h === 'technicality' || h.startsWith('technicality/')) { mark('#/technicality'); await technicality(h.slice(13) || 'start'); }

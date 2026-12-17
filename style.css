@@ -85,3 +85,7 @@ main{padding:28px 20px 60px}
 .sp-axis span{position:absolute;transform:translateX(-50%);font-size:13px;color:var(--mute)}
 .md .tip{min-height:3.2em;font-size:14px;color:var(--mute)}
 @media(max-width:600px){.sp-row{grid-template-columns:1fr;gap:0;margin-bottom:8px}}
+.score{display:inline-block;width:70px;height:8px;margin-right:6px;border-radius:4px;background:var(--line);vertical-align:middle}
+.score i{display:block;height:100%;border-radius:4px;background:var(--acc)}
+.cat td.sc{white-space:nowrap}
+@media(max-width:600px){.score{display:none}}

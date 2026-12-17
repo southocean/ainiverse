@@ -1,0 +1,417 @@
+{
+ "collected": "17 December 2026",
+ "studios": [
+  {
+   "name": "Holywater",
+   "country": "Ukraine / US",
+   "audience": 4,
+   "business": 5,
+   "news": 5,
+   "dated": 3,
+   "what": "The company behind the My Drama app. It opened an AI content studio in December 2026.",
+   "now": "More than 100 million app installs and about 200 staff, by its own count. It says it is profitable. Most hits so far are live action.",
+   "next": "Fox has ordered at least 200 vertical titles over two years. Kevin Hart's company is making 25 more.",
+   "genre": "Romance, revenge, horror",
+   "selling": "Cheap vertical series, tested fast",
+   "viewers": "App viewers on phones",
+   "side": "Subscriptions (about 80% of revenue), books, AI series made for others",
+   "sources": [
+    {
+     "t": "CNBC, Nov 2026",
+     "u": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html"
+    },
+    {
+     "t": "Deadline, Dec 2026",
+     "u": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Holywater_(company)"
+    }
+   ]
+  },
+  {
+   "name": "Toonstar",
+   "country": "US",
+   "audience": 5,
+   "business": 4,
+   "news": 2,
+   "dated": 1,
+   "what": "AI-assisted cartoon studio, best known for StEvEn & Parker on YouTube.",
+   "now": "It claims 175 million views in one month and 16 million viewers a week. Signed with the talent agency WME.",
+   "next": "A multi-year deal to turn HarperCollins books into shows, starting with The Friendship List. No date.",
+   "genre": "Comedy cartoons",
+   "selling": "Fast, cheap episodes with human writers and artists",
+   "viewers": "Children and teenagers",
+   "side": "Making shows for book publishers and creators",
+   "sources": [
+    {
+     "t": "Company page",
+     "u": "https://www.linkedin.com/company/toonstarhq"
+    },
+    {
+     "t": "Fast Company",
+     "u": "https://www.fastcompany.com/91520719/harpercollins-is-forging-ahead-with-ai-assisted-dramas-based-on-books-some-authors-have-concerns"
+    },
+    {
+     "t": "Hollywood Reporter",
+     "u": "https://www.hollywoodreporter.com/business/business-news/ai-powered-animation-studio-toonstar-wme-exclusive-1236260904/"
+    }
+   ]
+  },
+  {
+   "name": "Collective (Historyverse and Galleri5)",
+   "country": "India",
+   "audience": 4,
+   "business": 4,
+   "news": 4,
+   "dated": 5,
+   "what": "A talent company with an AI studio for Indian history and myth.",
+   "now": "Its 100-episode AI Mahabharat had 6.5 million views on its first day and a reported 26.5 million soon after.",
+   "next": "Chiranjeevi Hanuman is listed for cinemas on 25 December 2026, after several delays.",
+   "genre": "Myth and history epics",
+   "selling": "Stories everyone already knows, at a scale that was too expensive before",
+   "viewers": "Indian families, on streaming and TV",
+   "side": "Talent management, brand work, AI production software",
+   "sources": [
+    {
+     "t": "Advanced Television",
+     "u": "https://www.advanced-television.com/2025/10/30/india-record-breaking-launch-for-mahabharat-ek-dharamyudh/"
+    },
+    {
+     "t": "Slate, Indian Television",
+     "u": "https://indiantelevision.com/iworld/collective-studios-unveils-historyverse-slate-for-zee5-jiostar-and-cinemas/"
+    },
+    {
+     "t": "Release date",
+     "u": "https://moviereleaseradar.com/movie/chiranjeevi-hanuman-the-eternal/"
+    }
+   ]
+  },
+  {
+   "name": "Shuimu Intelligent (Chushou AI)",
+   "country": "China",
+   "audience": 5,
+   "business": 3,
+   "news": 3,
+   "dated": 1,
+   "what": "One of the larger AI short-drama makers.",
+   "now": "It claims nearly 5 billion views and about 300 works in 2026.",
+   "next": "More volume. We found no dated titles.",
+   "genre": "Short dramas, animated and realistic",
+   "selling": "Volume: many titles, a few big hits",
+   "viewers": "Douyin viewers in China",
+   "side": "An AI creation platform for other makers",
+   "sources": [
+    {
+     "t": "Unique Research, Dec 2026",
+     "u": "https://uniqueresearch.substack.com/p/ai-short-dramas-on-the-same-3000"
+    }
+   ]
+  },
+  {
+   "name": "Higgsfield",
+   "country": "US / Kazakhstan",
+   "audience": 2,
+   "business": 5,
+   "news": 5,
+   "dated": 1,
+   "what": "An AI video tool company that also makes its own films and series.",
+   "now": "A reported $333 million yearly revenue pace, from tools. Its top original series we saw shows 388K views.",
+   "next": "Reported to be raising at about $15 billion. No dated film found.",
+   "genre": "Action, fantasy",
+   "selling": "Showing what its own tools can do: a 95-minute film for under $500K",
+   "viewers": "Creators first, viewers second",
+   "side": "The films advertise the software, which is the real business",
+   "sources": [
+    {
+     "t": "TechCrunch, Dec 2026",
+     "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video"
+    },
+    {
+     "t": "Original series",
+     "u": "https://higgsfield.ai/original-series"
+    },
+    {
+     "t": "Hell Grind",
+     "u": "https://en.wikipedia.org/wiki/Hell_Grind"
+    }
+   ]
+  },
+  {
+   "name": "Invisible Universe",
+   "country": "US",
+   "audience": 4,
+   "business": 3,
+   "news": 1,
+   "dated": 0,
+   "what": "Creates cartoon characters that live on social media.",
+   "now": "A profile lists over 13 million followers and 3 billion views across its characters.",
+   "next": "No clear news in the last six months.",
+   "genre": "Family cartoons",
+   "selling": "Characters first, films later",
+   "viewers": "Families on TikTok, Instagram and YouTube",
+   "side": "Rents its studio software to brands and toy companies",
+   "sources": [
+    {
+     "t": "Profile",
+     "u": "https://startupintros.com/orgs/invisible-universe"
+    },
+    {
+     "t": "Forbes, 2025",
+     "u": "https://www.forbes.com/sites/charliefink/2025/05/21/invisible-universe-unveils-invisible-studio-an-ai-engine-for-short-form-video/"
+    }
+   ]
+  },
+  {
+   "name": "Wonder Studios",
+   "country": "UK",
+   "audience": 3,
+   "business": 3,
+   "news": 3,
+   "dated": 2,
+   "what": "London studio and community for AI filmmakers.",
+   "now": "Its short-film series Beyond the Loop has 14.8 million views, by its own count. It has raised over $15 million.",
+   "next": "An October 2026 deal takes the series to TV apps such as Roku and Samsung. New originals are planned.",
+   "genre": "Short-film anthologies",
+   "selling": "Finds online filmmakers and gives them a bigger stage",
+   "viewers": "Film and AI fans",
+   "side": "Adverts, a talent marketplace, training filmmakers",
+   "sources": [
+    {
+     "t": "Press release, Oct 2026",
+     "u": "https://finance.yahoo.com/media-advertising/articles/wonder-studios-signs-first-kind-132200694.html"
+    },
+    {
+     "t": "Forbes, Jun 2026",
+     "u": "https://www.forbes.com/sites/maureenkerr/2026/06/09/wonder-studios-wants-to-turn-ai-short-films-into-the-next-big-ip/"
+    }
+   ]
+  },
+  {
+   "name": "Innovative Dreams",
+   "country": "US",
+   "audience": 2,
+   "business": 4,
+   "news": 2,
+   "dated": 1,
+   "what": "Set up in April 2026 by Luma and the faith studio Wonder Project, with support from Amazon's cloud business.",
+   "now": "Announced with The Old Stories: Moses, starring Ben Kingsley, on Wonder Project's Prime Video channel from 14 May 2026. No viewing figures.",
+   "next": "It will also serve other studios. No new titles found.",
+   "genre": "Bible stories",
+   "selling": "Real actors, AI worlds",
+   "viewers": "Christian families",
+   "side": "Effects and production work for other studios",
+   "sources": [
+    {
+     "t": "Deadline",
+     "u": "https://deadline.com/2026/04/wonder-project-ai-firm-luma-launch-innovative-dreams-hybrid-filmmaking-1236861786/"
+    },
+    {
+     "t": "Moses release",
+     "u": "https://collider.com/ben-kingsley-the-old-stories-moses-trailer-poster-wonder-project-prime-video/"
+    }
+   ]
+  },
+  {
+   "name": "Secret Level",
+   "country": "US",
+   "audience": 2,
+   "business": 4,
+   "news": 2,
+   "dated": 2,
+   "what": "Commercial studio led by director Jason Zada.",
+   "now": "Worked on Coca-Cola's AI Christmas adverts in 2024 and 2025.",
+   "next": "Its horror film Terrarium was reported in production in May 2026, paid for by Artlist. No date.",
+   "genre": "Adverts, horror",
+   "selling": "Famous brand clients",
+   "viewers": "Brands first, horror fans next",
+   "side": "Adverts and a paid AI film academy",
+   "sources": [
+    {
+     "t": "Deadline, May 2026",
+     "u": "https://deadline.com/2026/05/steven-schneider-aiterrarium-artlist-secret-level-1236921953/"
+    },
+    {
+     "t": "TheWrap",
+     "u": "https://www.thewrap.com/industry-news/tech/ai-studio-secret-level-academy-classes-exclusive/"
+    }
+   ]
+  },
+  {
+   "name": "Utopai Studios",
+   "country": "US",
+   "audience": 0,
+   "business": 5,
+   "news": 5,
+   "dated": 4,
+   "what": "The best-funded pure AI film studio.",
+   "now": "Raised a reported $60 million at a $1 billion valuation in October 2026. It has not released a film yet.",
+   "next": "Plans three films in about 3,000 North American cinemas in 2027. Cortés stars Antonio Banderas.",
+   "genre": "History epic, family animation, sci-fi series",
+   "selling": "Big films for much less money, with known stars and writers",
+   "viewers": "Mainstream cinema audiences",
+   "side": "Sells its production software by subscription",
+   "sources": [
+    {
+     "t": "Variety",
+     "u": "https://variety.com/2026/biz/news/utopai-studios-inside-billion-dollar-studio-betting-on-more-movies-more-hollywood-jobs-1236963668/"
+    },
+    {
+     "t": "Summary of the funding report",
+     "u": "https://lumienai.com/news/utopai-60-million-funding-ai-films-theaters-2026"
+    }
+   ]
+  },
+  {
+   "name": "Fable, with Gossip Goblin",
+   "country": "US",
+   "audience": 3,
+   "business": 2,
+   "news": 4,
+   "dated": 5,
+   "what": "Fable produced the first feature by Zack London, known online as Gossip Goblin.",
+   "now": "Gods Don't Give Gifts opened in one Los Angeles cinema on 4 December, with queues outside and an F from IndieWire. London has over 1 million Instagram followers.",
+   "next": "Wide US release on 22 January 2027.",
+   "genre": "Dark sci-fi",
+   "selling": "A known artist with a recognisable style",
+   "viewers": "Adult sci-fi fans who already follow him",
+   "side": "Showrunner, an app where users make their own episodes",
+   "sources": [
+    {
+     "t": "Release and reviews",
+     "u": "https://www.therundown.ai/news/gods-dont-give-gifts-ai-film-audience-test"
+    },
+    {
+     "t": "Washington Times, Dec 2026",
+     "u": "https://www.washingtontimes.com/news/2026/dec/2/gossip-goblin-prepares-release-first-ai-made-feature-film/"
+    },
+    {
+     "t": "Fable",
+     "u": "https://en.wikipedia.org/wiki/Fable_Studio"
+    }
+   ]
+  },
+  {
+   "name": "Primordial Soup",
+   "country": "US",
+   "audience": 2,
+   "business": 3,
+   "news": 3,
+   "dated": 1,
+   "what": "Founded by director Darren Aronofsky, with Google DeepMind as a partner.",
+   "now": "Its series On This Day… 1776 runs on TIME's YouTube channel. Critics were harsh.",
+   "next": "Planned to raise $15 million, according to a July 2026 filing. No new title found.",
+   "genre": "History, art films",
+   "selling": "A famous director",
+   "viewers": "Film and history audiences",
+   "side": "Helps Google improve its video model",
+   "sources": [
+    {
+     "t": "TIME",
+     "u": "https://time.com/7360487/time-studios-partners-with-primordial-soup-to-distribute-on-this-day-1776/"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Primordial_Soup_(studio)"
+    }
+   ]
+  },
+  {
+   "name": "Promise",
+   "country": "US",
+   "audience": 1,
+   "business": 3,
+   "news": 4,
+   "dated": 2,
+   "what": "Started by former YouTube executives and director Dave Clark.",
+   "now": "35 staff. Backed by Andreessen Horowitz, Peter Chernin and Google. No feature released.",
+   "next": "Took part in Disney's 2026 startup programme and showed its work there in November. Horror film Touch Grass, with real actors, was announced in August. No date.",
+   "genre": "Horror",
+   "selling": "Top Hollywood and tech backers",
+   "viewers": "Horror fans",
+   "side": "Owns the film school Curious Refuge, and builds its own production software",
+   "sources": [
+    {
+     "t": "Forbes, Jul 2026",
+     "u": "https://www.forbes.com/sites/maureenkerr/2026/07/24/dave-clarks-ai-studio-promise-aims-for-films-hollywood-can-release/"
+    },
+    {
+     "t": "Deadline, Aug 2026",
+     "u": "https://deadline.com/2026/08/promise-ai-horror-feature-touch-grass-dave-clark-backrooms-bloody-disgusting-1237028603/"
+    },
+    {
+     "t": "Disney, Nov 2026",
+     "u": "https://thewaltdisneycompany.com/news/accelerator-demo-day-2026/"
+    }
+   ]
+  },
+  {
+   "name": "Spongeworthy",
+   "country": "Turkey",
+   "audience": 1,
+   "business": 3,
+   "news": 4,
+   "dated": 3,
+   "what": "Istanbul studio making AI art-house films.",
+   "now": "HBO Max Turkey has picked up three of its films.",
+   "next": "A Woman Asleep and Digger are planned for Turkish cinemas in 2027.",
+   "genre": "Art-house drama",
+   "selling": "A real streaming deal for fully AI films",
+   "viewers": "Turkish art-house viewers",
+   "side": "None found",
+   "sources": [
+    {
+     "t": "Variety",
+     "u": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/"
+    }
+   ]
+  },
+  {
+   "name": "Asteria",
+   "country": "US",
+   "audience": 1,
+   "business": 3,
+   "news": 1,
+   "dated": 1,
+   "what": "Co-founded by Bryn Mooser and Natasha Lyonne, and owned by the AI company Moonvalley.",
+   "now": "Its short ChikaBOOM! premiered at Tribeca in June 2026.",
+   "next": "Natasha Lyonne's film Uncanny Valley has no date, 20 months after it was announced.",
+   "genre": "Sci-fi, animation",
+   "selling": "An AI model trained on cleared material",
+   "viewers": "Film fans worried about AI ethics",
+   "side": "The model is sold to other filmmakers",
+   "sources": [
+    {
+     "t": "Film page",
+     "u": "https://en.wikipedia.org/wiki/Uncanny_Valley_(film)"
+    },
+    {
+     "t": "TechCrunch",
+     "u": "https://techcrunch.com/2025/07/08/moonvalleys-ethical-ai-video-model-for-filmmakers-is-now-publicly-available/"
+    }
+   ]
+  },
+  {
+   "name": "Mateo AI Studio",
+   "country": "South Korea",
+   "audience": 1,
+   "business": 2,
+   "news": 3,
+   "dated": 0,
+   "what": "Made Raphael with the broadcaster group MBC C&I.",
+   "now": "Raphael opened on 25 November 2026 and had sold 4,180 tickets by early December.",
+   "next": "No next title found.",
+   "genre": "Sci-fi action",
+   "selling": "A long cinema film made fully with AI",
+   "viewers": "Korean cinema audiences",
+   "side": "Not known. Part of the budget was a government grant",
+   "sources": [
+    {
+     "t": "JoongAng Daily, Dec 2026",
+     "u": "https://www.koreajoongangdaily.com/lifestyle/slick-visuals-arent-enough-korean-ai-features-struggle-at-box-office/13005496"
+    }
+   ]
+  }
+ ]
+}
