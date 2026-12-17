@@ -28,6 +28,16 @@
      "t": "Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Holywater_(company)"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.holywater.tech/"
+    },
+    {
+     "t": "My Drama app",
+     "u": "https://my-drama.com/"
+    }
    ]
   },
   {
@@ -65,6 +75,16 @@
      "t": "Variety, Gotham deal",
      "u": "https://variety.com/2026/artisans/news/the-gotham-group-and-toonstar-new-animated-series-1236921611/"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.toonstar.com/"
+    },
+    {
+     "t": "StEvEn & Parker on YouTube",
+     "u": "https://www.youtube.com/@ParkerJames"
+    }
    ]
   },
   {
@@ -94,6 +114,16 @@
      "t": "Release date",
      "u": "https://moviereleaseradar.com/movie/chiranjeevi-hanuman-the-eternal/"
     }
+   ],
+   "links": [
+    {
+     "t": "Galleri5 website",
+     "u": "https://www.galleri5.com/"
+    },
+    {
+     "t": "Galleri5 on YouTube",
+     "u": "https://www.youtube.com/@galleri5"
+    }
    ]
   },
   {
@@ -114,6 +144,12 @@
     {
      "t": "Unique Research, Dec 2026",
      "u": "https://uniqueresearch.substack.com/p/ai-short-dramas-on-the-same-3000"
+    }
+   ],
+   "links": [
+    {
+     "t": "Chushou AI website (Chinese)",
+     "u": "https://chushou.art/"
     }
    ]
   },
@@ -148,6 +184,16 @@
      "t": "Revenue claim",
      "u": "https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://higgsfield.ai/"
+    },
+    {
+     "t": "Original series",
+     "u": "https://higgsfield.ai/original-series"
+    }
    ]
   },
   {
@@ -172,6 +218,12 @@
     {
      "t": "Forbes, 2025",
      "u": "https://www.forbes.com/sites/charliefink/2025/05/21/invisible-universe-unveils-invisible-studio-an-ai-engine-for-short-form-video/"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.invisibleuniverse.com/"
     }
    ]
   },
@@ -198,6 +250,16 @@
      "t": "Forbes, Jun 2026",
      "u": "https://www.forbes.com/sites/maureenkerr/2026/06/09/wonder-studios-wants-to-turn-ai-short-films-into-the-next-big-ip/"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://wonderstudios.com/"
+    },
+    {
+     "t": "YouTube",
+     "u": "https://www.youtube.com/@WonderStudiosOfficial"
+    }
    ]
   },
   {
@@ -222,6 +284,12 @@
     {
      "t": "Moses release",
      "u": "https://collider.com/ben-kingsley-the-old-stories-moses-trailer-poster-wonder-project-prime-video/"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://innovativedreams.com/"
     }
    ]
   },
@@ -248,6 +316,12 @@
      "t": "TheWrap",
      "u": "https://www.thewrap.com/industry-news/tech/ai-studio-secret-level-academy-classes-exclusive/"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.secretlevel.co/"
+    }
    ]
   },
   {
@@ -272,6 +346,12 @@
     {
      "t": "Summary of the funding report",
      "u": "https://lumienai.com/news/utopai-60-million-funding-ai-films-theaters-2026"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.utopaistudios.com/"
     }
    ]
   },
@@ -302,6 +382,24 @@
      "t": "Fable",
      "u": "https://en.wikipedia.org/wiki/Fable_Studio"
     }
+   ],
+   "links": [
+    {
+     "t": "Gossip Goblin website",
+     "u": "https://www.gossipgoblin.studio/"
+    },
+    {
+     "t": "Gossip Goblin on YouTube",
+     "u": "https://www.youtube.com/@Gossip.Goblin"
+    },
+    {
+     "t": "Gods Don't Give Gifts",
+     "u": "https://godsdontgivegifts.com/"
+    },
+    {
+     "t": "Fable's Showrunner app",
+     "u": "https://www.showrunnerstudio.com/"
+    }
    ]
   },
   {
@@ -326,6 +424,16 @@
     {
      "t": "Wikipedia",
      "u": "https://en.wikipedia.org/wiki/Primordial_Soup_(studio)"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.primordialsoup.ai/"
+    },
+    {
+     "t": "TIME's YouTube channel",
+     "u": "https://www.youtube.com/@TIME"
     }
    ]
   },
@@ -356,6 +464,12 @@
      "t": "Disney, Nov 2026",
      "u": "https://thewaltdisneycompany.com/news/accelerator-demo-day-2026/"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.promise.ai/"
+    }
    ]
   },
   {
@@ -376,6 +490,12 @@
     {
      "t": "Variety",
      "u": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.spongeworthy.studio/"
     }
    ]
   },
@@ -402,6 +522,12 @@
      "t": "TechCrunch",
      "u": "https://techcrunch.com/2025/07/08/moonvalleys-ethical-ai-video-model-for-filmmakers-is-now-publicly-available/"
     }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://www.asteriafilm.com/"
+    }
    ]
   },
   {
@@ -423,6 +549,12 @@
      "t": "JoongAng Daily, Dec 2026",
      "u": "https://www.koreajoongangdaily.com/lifestyle/slick-visuals-arent-enough-korean-ai-features-struggle-at-box-office/13005496"
     }
+   ],
+   "links": [
+    {
+     "t": "Website (Korean)",
+     "u": "https://www.mateoaistudio.com/"
+    }
    ]
   },
   {
@@ -443,6 +575,12 @@
     {
      "t": "Variety",
      "u": "https://variety.com/2026/film/news/lionsgate-equity-stake-runway-ai-franchises-for-ai-show-1236775590/"
+    }
+   ],
+   "links": [
+    {
+     "t": "Website",
+     "u": "https://runway.com/studios"
     }
    ]
   }

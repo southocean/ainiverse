@@ -16,11 +16,11 @@
 
 **Five to watch closely:**
 
-- **Collective** is strong on both. Its Hanuman film on 25 December is the first big test of an AI film with a huge built-in audience.
-- **Fable and Gossip Goblin** go wide on 22 January. It shows whether an online following buys cinema tickets.
-- **Utopai** has the most money and no released film. 2027 decides everything.
-- **Toonstar** already has the viewers, and is adding a YouTuber with over 125 million followers.
-- **Holywater** is the nearest to our short-form plan. [Its own study](https://cveintiuno.com/futuro-sintetico-para-el-vertical) says AI series turn viewers into customers about as well as live-action ones.
+- **[Collective](https://www.galleri5.com/)** is strong on both. Its Hanuman film on 25 December is the first big test of an AI film with a huge built-in audience.
+- **[Fable and Gossip Goblin](https://www.gossipgoblin.studio/)** go wide on 22 January. It shows whether an online following buys cinema tickets.
+- **[Utopai](https://www.utopaistudios.com/)** has the most money and no released film. 2027 decides everything.
+- **[Toonstar](https://www.toonstar.com/)** already has the viewers, and is adding a YouTuber with over 125 million followers.
+- **[Holywater](https://www.holywater.tech/)** is the nearest to our short-form plan. [Its own study](https://cveintiuno.com/futuro-sintetico-para-el-vertical) says AI series turn viewers into customers about as well as live-action ones.
 
 <h2 id="calendar">Coming up</h2>
 
