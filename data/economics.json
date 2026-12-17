@@ -1,0 +1,24 @@
+{
+ "target": 10,
+ "limit": 20,
+ "rates": [0.05, 0.1, 0.33],
+ "joyrender": [["Weakest", 50010], ["Typical", 277483], ["Average", 475565], ["Best", 2460759]],
+ "tools": [{"name": "ElevenLabs Starter", "price": 6}, {"name": "Suno Pro", "price": 10}],
+ "shots": [
+  {"id": "key", "name": "Key line, close on the face", "why": "The joke or the true moment. Spend here.", "cuts": 2, "clips": 2, "seconds": 5, "tries": 5},
+  {"id": "talk", "name": "Conversation", "why": "Film each person's whole side once, then cut back and forth.", "cuts": 8, "clips": 4, "seconds": 10, "tries": 3},
+  {"id": "wide", "name": "Opening wide, new place", "why": "Nobody speaks, so small faults hide.", "cuts": 2, "clips": 2, "seconds": 5, "tries": 3},
+  {"id": "insert", "name": "Back, hands, object", "why": "No face and no lips.", "cuts": 2, "clips": 2, "seconds": 4, "tries": 2},
+  {"id": "crop", "name": "Closer crop of a clip you have", "why": "Enlarged in the edit.", "cuts": 1, "clips": 0, "seconds": 0, "tries": 0},
+  {"id": "zoom", "name": "Slow zoom on a picture", "why": "Made in the edit.", "cuts": 1, "clips": 0, "seconds": 0, "tries": 0}
+ ],
+ "pay": [
+  {"id": "ultra", "name": "Google AI Ultra, 720p", "plan": 100, "seconds": 3333},
+  {"id": "pro", "name": "Google AI Pro, 720p", "plan": 20, "seconds": 333},
+  {"id": "prod", "name": "Google AI Pro, 720p, daily credits used", "plan": 20, "seconds": 633},
+  {"id": "low", "name": "Google AI Pro, 360p enlarged", "plan": 20, "seconds": 1000},
+  {"id": "omni", "name": "Gemini Omni Flash, 720p, per second", "sec": 0.07},
+  {"id": "kling", "name": "Kling 4.0, 720p, per second", "sec": 0.157},
+  {"id": "seed", "name": "Seedance 2.5, 720p, per second", "sec": 0.3}
+ ]
+}

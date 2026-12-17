@@ -42,7 +42,7 @@ Almost every big Elizabeth video began as a Short that worked ([the evidence](#/
 
 ### 3. Build the show bible
 
-Make this once and reuse it in every episode:
+Make this once and reuse it in every episode. [Making a series](#/technicality/series) shows how.
 
 - **Characters:** sheets for the lead and the sidekick, in each costume they need, plus the exact description.
 - **Places:** a sheet for each room, with the direction of the light noted.
@@ -85,6 +85,8 @@ Eleven minutes, keeping one clip in three: about 2,000 seconds of generated vide
 | Kling 4.0, 1080p | about $470 |
 
 One in three is our assumption. B-roll on a cheaper model, and stills with a slow zoom added in the edit, bring it down.
+
+[Economics](#/economics) shows how to bring a Short down to about $10.
 
 ## Short or long first?
 

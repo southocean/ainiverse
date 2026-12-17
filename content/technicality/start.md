@@ -20,23 +20,15 @@ Steps 5 and 6 swap when you record the voices first, which we recommend for dial
 
 **Steps 3 and 4 decide the quality.** Stills are cheap and quick to redo. Video is slow and costs many times more. Fix the face, the costume and the light in the still; never hope the video step will repair them.
 
-## What GLUMLOT says about his own process
+## What the makers say
 
-Dev Walker, who makes GLUMLOT, directed music videos and commercials first. In an [80-minute interview](https://www.youtube.com/watch?v=OJpwmBUMfL8) recorded in 2025 he described his method. His newer films may use newer tools, but this is the clearest first-hand account we found.
-
-- **Two tools, one route.** Midjourney for stills, then each still into Runway for motion. He avoids adding tools because it makes him less likely to start. ([19:51](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=1191))
-- **Small camera moves.** A slow push forward is enough. Big swooping moves show off the tool instead of the work. ([45:10](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=2710))
-- **Mix the shot sizes on purpose.** Wide says where we are, medium says who is there, close-up says what they feel. A run of one size goes stale within a minute. ([48:33](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=2913))
-- **Beginning, middle and end come first,** even when there is almost no plot. Then he breaks them into shots. ([50:55](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=3055))
-- **Direct the energy across the cut.** This is the secret of his transitions, and it has [its own section](#/technicality/short) under Short form. ([54:30](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=3270))
-- **Music shapes the edit.** He changes the tempo of a track in Ableton so the cuts land on it. ([32:58](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=1978))
-- **He published 15–20 videos in different styles** before he found his own. ([19:42](https://www.youtube.com/watch?v=OJpwmBUMfL8&t=1182))
+**GLUMLOT** explained his whole method in a long interview: Midjourney for stills, Runway for motion, small camera moves, and movement that carries across each cut. [All his technical tips](#/technicality/glumlot), with times.
 
 JoyRender and Queen Elizabeth I have not published their tools. JoyRender's [site](https://joyrenderstudios.com/) says only that one person makes every film, after hours. The creator of Elizabeth sells a [£89 workflow e-book](https://cosminacreates.shop/product/elizabeth-i-ai-workflow/). Where this guide describes those two, it describes what is visible on screen.
 
 ## The tools, by job
 
-Start with one tool per row. Add another only when the first one fails you.
+Start with one tool per row. Add another only when the first one fails you. [Tools](#/technicality/tools) shows who uses what, and our pick.
 
 | Job | Options | Price signal, December 2026 |
 | --- | --- | --- |
@@ -53,15 +45,16 @@ Start with one tool per row. Add another only when the first one fails you.
 | --- | --- | --- | --- |
 | Gemini Omni Flash | [15 s](https://aistudio.google.com/docs/omni), with sound | Cheap tests and drafts | about $0.07 at 720p |
 | Kling 4.0 | [30 s](https://fal.ai/learn/devs/kling-4-0-vs-seedance-2-5), with sound and several shots in one clip | Camera moves, long takes | $0.157 at 720p, $0.235 at 1080p |
-| Seedance 2.5 | 30 s, with sound | People, hands, two characters in frame | $0.473 at 720p, $1.164 at 1080p |
+| Seedance 2.5 | 30 s, with sound | People, hands, two characters in frame | $0.30 at 720p, $0.68 at 1080p |
 
-The Kling and Seedance prices come from fal, a site that hosts many models and charges per second instead of by monthly plan. Others charge quite different amounts, so compare before you pay. The "good for" column comes from [one seller's own tests](https://dev.to/turbogen_app/consistent-characters-in-ai-video-the-still-first-workflow-seedance-25-kling-40-grok-veo-2pme), so run your own.
+The Kling price is from [fal](https://fal.ai/learn/devs/kling-4-0-vs-seedance-2-5) and the Seedance price from [Runway](https://docs.dev.runwayml.com/guides/pricing/), both paid per second. fal charges much more for Seedance, so compare before you pay. The "good for" column comes from [one seller's own tests](https://dev.to/turbogen_app/consistent-characters-in-ai-video-the-still-first-workflow-seedance-25-kling-40-grok-veo-2pme), so run your own.
 
 **Check the date on any tutorial.** Many still teach Veo 3.1. Google [shut its preview down for developers](https://aistudio.google.com/docs/video) on 22 October 2026.
 
 ## Words you will meet
 
 - **Text-to-video:** you describe a shot and the model invents everything. Fast, and different every time.
+- **Still:** one picture, normally the first frame of a shot. The video model moves it.
 - **Image-to-video:** you give a still and describe only the movement. This is the one to learn.
 - **Reference sheet:** the same character from the front, three-quarter and full length, in one costume and neutral light.
 - **First and last frame:** you give two stills and the model films the journey between them. Good for match cuts and transformations.

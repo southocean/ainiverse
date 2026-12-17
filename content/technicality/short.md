@@ -139,9 +139,11 @@ A 75-second Short, keeping one clip in four: about 300 seconds of generated vide
 | --- | --- |
 | Gemini Omni Flash, 720p | about $21 |
 | Kling 4.0, 1080p | about $71 |
-| Seedance 2.5, 720p | about $142 |
+| Seedance 2.5, 720p | about $90 |
 
-Add a few dollars for stills, and more if you generate extra seconds to cut with. One in four is our assumption; track your own ratio from the first Short. Plans with monthly credits can work out cheaper.
+Add a few dollars for stills, and more if you generate extra seconds to cut with. One in four is our assumption; track your own ratio from the first Short.
+
+[Economics](#/economics) shows how to bring a Short down to about $10.
 
 ## When it looks wrong
 

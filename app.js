@@ -115,7 +115,7 @@ async function lab() {
   main.innerHTML = md(text).replace('</article>', table + '</article>');
 }
 
-const TECH = [['start', 'Start here'], ['short', 'Short form'], ['long', 'Long form']];
+const TECH = [['start', 'Start here'], ['short', 'Short form'], ['long', 'Long form'], ['series', 'Making a series'], ['glumlot', 'GLUMLOT’s tips'], ['tools', 'Tools']];
 const clock = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 
 async function technicality(id) {
@@ -123,6 +123,7 @@ async function technicality(id) {
   const [text, data] = await Promise.all([get(`content/technicality/${id}.md`), get('data/rhythm.json', 'json')]);
   const tabs = TECH.map(([k, name]) => `<a href="#/technicality/${k}"${k === id ? ' aria-current="page"' : ''}>${name}</a>`).join('');
   main.innerHTML = `<nav class="sub" aria-label="Technicality">${tabs}</nav>` + md(text);
+  jumps();
   main.querySelectorAll('.rhythm').forEach(el => {
     el.innerHTML = el.dataset.films.split(',').map(key => {
       const f = data.films[key]; let at = 0;
@@ -136,6 +137,46 @@ async function technicality(id) {
       return `<figure><figcaption><b>${esc(f.title)}</b> <span>${esc(f.by)} · ${f.shots.length} shots in ${clock(total)} · typical shot ${mid.toFixed(1)} s</span></figcaption><div class="strip">${bars}</div></figure>`;
     }).join('') + `<p class="note">${esc(data.note)}</p>`;
   });
+}
+
+/* One finished minute, built from the kinds of shot in it. tries = { kind id: number }. Seconds are paid seconds. */
+function recipe(d, tries) {
+  const rows = d.shots.map(s => ({ ...s, tries: tries[s.id], paid: s.clips * s.seconds * tries[s.id] }));
+  return { rows, paid: rows.reduce((a, r) => a + r.paid, 0), cuts: rows.reduce((a, r) => a + r.cuts, 0) };
+}
+
+async function economics() {
+  const [text, d] = await Promise.all([get('content/economics.md'), get('data/economics.json', 'json')]);
+  main.innerHTML = md(text);
+  const $ = n => '$' + (n >= 1e3 ? (Math.round(n / 100) * 100).toLocaleString('en') : n >= 20 ? Math.round(n) : n.toFixed(2));
+  const num = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + ' million' : (n >= 1e3 ? Math.round(n / 1e3) * 1e3 : Math.round(n)).toLocaleString('en');
+  const el = id => document.getElementById(id);
+  const table = (heads, rows) => `<div class="tbl cat"><table><thead><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+  const tools = d.tools.reduce((a, t) => a + t.price, 0), usual = Object.fromEntries(d.shots.map(s => [s.id, s.tries]));
+
+  el('calc').innerHTML = `<div class="picks"><label>Paying for video with<select id="c-p">${d.pay.map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join('')}</select></label><label>Shorts a month<select id="c-n">${[4, 8, 10, 15, 20].map(n => `<option${n === 10 ? ' selected' : ''}>${n}</option>`).join('')}</select></label></div>
+    ${table(['Kind of shot', 'Cuts in the film', 'Clips made', 'Length', 'Tries each', 'Paid seconds'], [...d.shots.map(s => `<tr><td><b>${esc(s.name)}</b><br><span class="why">${esc(s.why)}</span></td><td class="n">${s.cuts}</td><td class="n">${s.clips || 'none'}</td><td class="n">${s.clips ? s.seconds + ' s' : ''}</td><td class="n">${s.clips ? `<input class="try" type="number" min="1" max="60" value="${s.tries}" data-id="${s.id}" aria-label="Tries for: ${esc(s.name)}">` : ''}</td><td class="n" id="p-${s.id}">0</td></tr>`), '<tr><td><b>One 60-second Short</b></td><td class="n" id="p-cuts"></td><td class="n" id="p-clips"></td><td></td><td></td><td class="n"><b id="p-all"></b></td></tr>'])}<div id="c-out" aria-live="polite"></div>`;
+
+  const draw = () => {
+    const tries = { ...usual };
+    document.querySelectorAll('.try').forEach(i => { tries[i.dataset.id] = Math.min(60, Math.max(1, Math.round(+i.value) || 1)); });
+    const r = recipe(d, tries), p = d.pay.find(x => x.id === el('c-p').value), n = +el('c-n').value;
+    r.rows.forEach(x => { el('p-' + x.id).textContent = x.clips ? x.paid : 0; });
+    el('p-cuts').textContent = r.cuts; el('p-clips').textContent = r.rows.reduce((a, x) => a + x.clips, 0); el('p-all').textContent = r.paid;
+    const fits = p.plan ? Math.floor(p.seconds / r.paid) : n, over = fits < n;
+    const month = (p.plan || r.paid * n * p.sec) + tools, made = Math.min(n, fits), each = made ? month / made : 0;
+    const big = (v, label) => `<div><b>${v}</b><span>${label}</span></div>`;
+    const verdict = !made ? 'This plan cannot finish one Short.' : each <= d.target ? `Inside the $${d.target} target.` : each <= d.limit ? `Over the $${d.target} target, inside the $${d.limit} limit.` : `Over the $${d.limit} limit.`;
+    el('c-out').innerHTML = `<div class="bigs">${made ? big($(each), 'per Short') : ''}${big($(month), 'a month, voice and music included')}${p.plan ? big(fits, 'Shorts the plan can make') : ''}${made ? big(num(each / d.rates[1] * 1000), 'views to earn it back') : ''}</div><p><b>${verdict}</b>${over && made ? ` The plan runs out after ${made}, so the cost is shared by ${made}.` : ''}</p>`;
+  };
+  ['c-p', 'c-n'].forEach(id => { el(id).onchange = draw; });
+  document.querySelectorAll('.try').forEach(i => { i.oninput = draw; });
+  draw();
+
+  const base = recipe(d, usual).paid;
+  el('pays').innerHTML = `<p>The same Short, ${base} paid seconds. Voice and music add $${tools} a month to every row.</p>` + table(['Paying with', 'A month', 'Shorts it makes', 'Video for one Short'], d.pay.map(p => `<tr><td><b>${esc(p.name)}</b></td><td class="n">${p.plan ? '$' + p.plan : 'per second'}</td><td class="n">${p.plan ? Math.floor(p.seconds / base) : 'no limit'}</td><td class="n"><b>${$(p.plan ? p.plan * base / p.seconds : base * p.sec)}</b></td></tr>`));
+  el('earn').innerHTML = table(['JoyRender Short', 'Views', ...d.rates.map(r => `At $${r.toFixed(2)}`)], d.joyrender.map(([name, v]) => `<tr><td><b>${esc(name)}</b></td><td class="n">${num(v)}</td>${d.rates.map(r => `<td class="n">${$(v / 1000 * r)}</td>`).join('')}</tr>`));
+  jumps();
 }
 
 function notFound() { main.innerHTML = '<article class="md"><h1>Not rendered yet</h1><p><a href="#/">Back to the universes</a></p></article>'; }
@@ -153,6 +194,7 @@ async function route() {
     else if (h === 'characters/patterns') { mark('#/characters'); await patterns(); }
     else if (h === 'characters/market') { mark('#/characters'); await market(); }
     else if (h === 'technicality' || h.startsWith('technicality/')) { mark('#/technicality'); await technicality(h.slice(13) || 'start'); }
+    else if (h === 'economics') { mark('#/economics'); await economics(); }
     else if (h === 'lab') { mark('#/lab'); labIndex(); }
     else if (h === 'lab/joyrender') { mark('#/lab'); await lab(); }
     else if (h === 'lab/tudor') { mark('#/lab'); await tudor(); }
