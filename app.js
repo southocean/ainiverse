@@ -188,6 +188,7 @@ async function route() {
   try {
     if (!h) { mark('#/'); await home(); }
     else if (h.startsWith('u/')) { mark('#/'); await universe(h.slice(2)); }
+    else if (h === 'workflow') { mark('#/workflow'); await page('content/workflow.md'); jumps(); }
     else if (h === 'toolkit') { mark('#/toolkit'); await page('content/toolkit.md'); }
     else if (h === 'characters') { mark('#/characters'); await page('content/characters.md'); jumps(); }
     else if (h === 'characters/studios') { mark('#/characters'); await studios(); }

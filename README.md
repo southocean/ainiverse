@@ -15,6 +15,7 @@ Live site: https://southocean.github.io/ainiverse/
 - `content/patterns.md` and `data/consistency.json`: 14 rival channels ranked by consistent success, with views, likes and comments per video, drawn at `#/characters/patterns` (17 Dec 2026).
 - `content/economics.md` and `data/economics.json`: what a Short can earn, what that lets you spend, and how to make it for about $10, drawn at `#/economics` (17 Dec 2026). Cash only; hours are never priced. Shots, tries, plans and rates are in the JSON; the prose quotes some totals, so update those too.
 - `content/studios.md` and `data/studios.json`: 17 AI film studios scored and ranked, drawn at `#/characters/studios` (17 Dec 2026).
+- `content/workflow.md`: the decision ladder for any piece made for many people, from values and emotional arc down to format, with the sharing research behind it.
 - `content/toolkit.md`: the recipe for a good video, distilled from the channels in the lab, with examples.
 - `content/technicality/*.md`: how the videos are made, step by step: start here, short form, long form, making a series, GLUMLOT's tips, tools (who uses what, and our pick). `data/rhythm.json` holds the measured shot lengths drawn on those pages.
 - `content/lab/*.md` and `data/lab/*.json`: video-by-video studies of JOYRENDER (48 Shorts) and Queen Elizabeth I (41 videos). Titles, views and lengths as of 16 Dec 2026; scripts were read for analysis and only short lines are quoted.
