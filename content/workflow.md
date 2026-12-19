@@ -9,11 +9,11 @@
 | 2 | [Belief](#belief) | One sentence the audience leaves with |
 | 3 | [Share motive](#share) | Why they send it, and to whom |
 | 4 | [World](#world) | The setting that makes the belief visible |
-| 5 | [Look](#look) | One aesthetic, matching or clashing on purpose |
-| 6 | [Format and characters](#format) | The repeatable setup |
+| 5 | [Signature](#look) | One look and one recurring face: what viewers expect |
+| 6 | [Format](#format) | The repeatable setup |
 | 7 | [Test and loop](#loop) | 10 to 20 cheap pieces, then rewrite rungs 1 to 6 |
 
-Rungs 0 to 4 carry over to any medium and are the part nobody can copy from one video. Rungs 5 and 6 are puzzle pieces: swap them between projects.
+Rungs 0 to 4 carry over to any medium and are the part nobody can copy from one video. Rungs 5 and 6 are puzzle pieces: swap them between projects, never within one channel.
 
 <h2 id="values">0. Values</h2>
 
@@ -87,11 +87,18 @@ Best: the piece asks for it. JoyRender's *Remind The Others* ends on an order th
 
 Any setting, any era, any culture, as long as it makes the belief visible. Social stories outlast survival stories in retelling ([Stubbersfield et al., 2015](https://research-portal.st-andrews.ac.uk/en/publications/serial-killers-spiders-and-cybersex-social-and-survival-informati/)); one strange thing in a familiar world is easiest to remember ([Norenzayan et al., 2006](https://doi.org/10.1207/s15516709cog0000_68)).
 
-<h2 id="look">5. Look</h2>
+<h2 id="look">5. Signature</h2>
 
-Mix and match between projects, never within one channel: a channel needs one look to be recognised. A clash between look and content can be the engine (1950s Technicolor with Gen Z slang).
+What makes a viewer know it is yours before the first line. A channel is a promise; break it and they scroll on.
 
-<h2 id="format">6. Format and characters</h2>
+- **One look.** Same era, palette, grain and lens on every piece. JoyRender: 1950s Technicolor on all 48 Shorts.
+- **One recurring face**, a character or a narrator voice. People follow people.
+- **One repeated beat**, such as an opening line, a sound or a closing card.
+- A clash between look and content can be the engine (1950s Technicolor with Gen Z slang).
+
+Cheapest faces to keep consistent: a silhouette, a mask, a helmet, an animal, a voice. Every visible face detail is a continuity bill.
+
+<h2 id="format">6. Format</h2>
 
 The repeatable setup: who talks to whom, how long, what returns every episode. See [Toolkit](#/toolkit) for the two-hander and the beat sheet.
 
